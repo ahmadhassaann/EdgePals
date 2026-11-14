@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EdgePals Edge Lab</title>
+<style>
+  :root {
+    --ink: #181A2F;
+    --navy: #242E49;
+    --slate: #37415C;
+    --peach: #FDA481;
+    --peach-ink: #C9673F;
+    --crimson: #B4182D;
+    --wine: #54162B;
+    --bg: #FFFFFF;
+    --surface: #F7F7FA;
+    --line: #E6E7EE;
+    --muted: #6B7186;
+    --ok: #2E7D5B;
+    --radius: 16px;
+    --shadow: 0 1px 2px rgba(24, 26, 47, .06), 0 8px 24px rgba(24, 26, 47, .06);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Segoe UI", "Inter", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+  body { padding: 20px 28px 40px; }
+  h1, h2, h3 { margin: 0; letter-spacing: -.01em; }
+  .muted { color: var(--muted); }
+
+  /* Header */
+  header { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo { width: 44px; height: 44px; border-radius: 12px; background: var(--ink); display: grid; place-items: center; }
+  .logo svg { width: 26px; height: 26px; }
+  .brand h1 { font-size: 22px; font-weight: 700; }
+  .brand p { margin: 2px 0 0; font-size: 13px; }
+  .badge { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 999px;
+    border: 1.5px solid var(--crimson); color: var(--crimson); font-weight: 700; font-size: 12px; letter-spacing: .06em; }
+  .badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--crimson); }
+
+  /* Tabs */
+  nav.tabs { display: flex; gap: 6px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+  nav.tabs button { border: 0; background: none; padding: 10px 16px; font: inherit; font-weight: 600; color: var(--muted);
+    border-bottom: 3px solid transparent; cursor: pointer; }
+  nav.tabs button.on { color: var(--ink); border-bottom-color: var(--crimson); }
+
+  /* Controls */
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; padding: 14px 16px; background: var(--surface);
+    border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 16px; }
+  .ctl { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); font-weight: 600; }
+  select { font: inherit; font-size: 14px; color: var(--ink); padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line);
+    background: #fff; }
+  .seg { display: inline-flex; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 3px; }
+  .seg button { border: 0; background: none; font: inherit; font-size: 13px; font-weight: 600; color: var(--slate); padding: 7px 12px;
+    border-radius: 9px; cursor: pointer; }
+  .seg button.on { background: var(--ink); color: #fff; }
+  .btn { border: 0; background: var(--ink); color: #fff; font: inherit; font-weight: 700; font-size: 13px; padding: 9px 14px;
+    border-radius: 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .timeline { flex: 1 1 260px; display: flex; align-items: center; gap: 10px; }
+  .modenote { flex: 1 1 100%; font-size: 12.5px; color: var(--slate); border-top: 1px dashed var(--line); padding-top: 10px; }
+  .modenote b { color: var(--ink); }
+  .modenote .tag { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; color: #fff;
+    margin-right: 8px; letter-spacing: .04em; }
+  .linechart canvas { width: 100%; height: 260px; display: block; }
+  input[type=range] { flex: 1; accent-color: var(--crimson); }
+  .clock { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--ink); min-width: 120px; text-align: right; }
+
+  /* Layout */
+  .grid-live { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; }
+  @media (max-width: 1180px) { .grid-live { grid-template-columns: 1fr; } }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; }
+  .card h3 { font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: var(--slate); margin-bottom: 12px; }
+  .stage { position: sticky; top: 12px; align-self: start; padding: 0; overflow: hidden; }
+  .stage canvas { display: block; width: 100%; }
+  .stage .cap { padding: 0 16px 14px; font-size: 12px; color: var(--muted); }
+  .side { display: flex; flex-direction: column; gap: 16px; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tile { background: var(--surface); border-radius: 12px; padding: 12px; }
+  .tile b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .tile span { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .tile.alert b { color: var(--crimson); }
+  .share { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--line); }
+  .share div { height: 100%; transition: width .25s; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; font-size: 12px; color: var(--slate); font-weight: 600; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .log { font-size: 12px; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; gap: 6px; min-height: 182px; }
+  .log div { display: grid; grid-template-columns: 52px 64px 1fr 70px; gap: 6px; align-items: center; padding: 6px 8px;
+    border-radius: 8px; background: var(--surface); }
+  .log .miss { background: #FBEDEF; color: var(--crimson); }
+  .pill { display: inline-block; padding: 2px 7px; border-radius: 6px; color: #fff; font-weight: 700; font-size: 11px; }
+  .scores { display: flex; flex-direction: column; gap: 7px; font-size: 12px; font-weight: 600; }
+  .scores .row { display: grid; grid-template-columns: 58px 1fr 44px; gap: 8px; align-items: center; }
+  .scores .bar { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+  .scores .bar div { height: 100%; }
+  .scores .win { color: var(--crimson); }
+  .formula { font-family: Consolas, "Cascadia Mono", monospace; font-size: 12.5px; background: var(--surface); border-radius: 10px;
+    padding: 10px; margin-bottom: 10px; color: var(--navy); line-height: 1.5; }
+  .chart canvas { width: 100%; height: 150px; display: block; }
+
+  /* Compare */
+  .grid-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 1000px) { .grid-compare { grid-template-columns: 1fr; } }
+  .mini h2 { font-size: 17px; display: flex; align-items: center; gap: 10px; }
+  .mini h2 small { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .mini canvas { width: 100%; display: block; margin: 10px 0; border-radius: 12px; background: var(--surface); }
+  .mini .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .mini .nums div { background: var(--surface); border-radius: 10px; padding: 8px 10px; }
+  .mini .nums b { display: block; font-size: 18px; font-variant-numeric: tabular-nums; }
+  .mini .nums span { font-size: 11px; color: var(--muted); font-weight: 600; }
+
+  /* Results */
+  .grid-results { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 1000px) { .grid-results { grid-template-columns: 1fr; } }
+  .bars { display: flex; flex-direction: column; gap: 12px; }
+  .bars .row { display: grid; grid-template-columns: 150px 1fr 80px; gap: 10px; align-items: center; font-size: 13px; font-weight: 600; }
+  .bars .track { height: 22px; border-radius: 8px; background: var(--surface); position: relative; overflow: hidden; }
+  .bars .track div { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 8px; }
+  .bars .track .p95 { background: transparent; border-right: 3px solid var(--ink); border-radius: 0; }
+  .bars .val { text-align: right; font-variant-numeric: tabular-nums; }
+  .stack { display: flex; height: 22px; border-radius: 8px; overflow: hidden; }
+  .stack div { height: 100%; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+  th { color: var(--slate); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+  .findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 16px; }
+  .finding { border-left: 4px solid var(--crimson); background: var(--surface); border-radius: 0 12px 12px 0; padding: 14px 16px; }
+  .finding b { font-size: 24px; display: block; color: var(--ink); }
+  .finding p { margin: 6px 0 0; font-size: 13px; color: var(--slate); line-height: 1.45; }
+
+  /* How it works */
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; align-items: stretch; margin-bottom: 16px; }
+  @media (max-width: 1000px) { .flow { grid-template-columns: 1fr; } }
+  .step { border-radius: 14px; padding: 14px; color: #fff; position: relative; }
+  .step h3 { color: #fff; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 6px; opacity: .85; }
+  .step p { margin: 0; font-size: 13px; line-height: 1.45; }
+  .note { font-size: 13px; color: var(--slate); line-height: 1.55; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#FDA481" stroke-width="2" stroke-linecap="round">
+        <circle cx="5" cy="12" r="2.4" fill="#FDA481"/><circle cx="19" cy="6" r="2.4"/><circle cx="19" cy="18" r="2.4"/>
+        <path d="M7.2 11 16.8 6.8M7.2 13l9.6 4.2"/>
+      </svg>
+    </div>
+    <div>
+      <h1>EdgePals Edge Lab</h1>
+      <p class="muted">Task offloading for a mobile pet-racing game &middot; real race events, simulated edge environment</p>
+    </div>
+  </div>
+  <div class="badge"><i></i>SIMULATED EDGE ENVIRONMENT</div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="live" class="on">Live simulation</button>
+  <button data-tab="compare">Compare strategies</button>
+  <button data-tab="results">Results</button>
+  <button data-tab="how">How it works</button>
+</nav>
+
+<section class="controls" id="controls">
+  <label class="ctl">Race <select id="race"></select></label>
+  <label class="ctl">Mobiles
+    <select id="mobiles">
+      <option value="0" selected>4 &middot; recorded</option><option value="4">4</option><option value="8">8</option>
+      <option value="16">16</option><option value="32">32</option><option value="64">64</option><option value="96">96</option>
+      <option value="128">128</option><option value="256">256</option>
+    </select>
+  </label>
+  <label class="ctl" id="localCtl" hidden><input type="checkbox" id="allowLocal"> phones may also process tasks</label>
+  <div class="ctl" id="strategyCtl">Strategy
+    <div class="seg" id="strategy">
+      <button data-s="CloudOnly" class="on">Cloud-Only</button>
+      <button data-s="NearestEdge">Nearest-Edge</button>
+      <button data-s="LoadBased">Load-Based</button>
+      <button data-s="Adaptive">Adaptive</button>
+    </div>
+  </div>
+  <label class="ctl" id="weightsCtl" hidden>Weights <select id="weights"></select></label>
+  <label class="ctl">Speed
+    <select id="speed"><option value="0.25">0.25&times;</option><option value="0.5">0.5&times;</option>
+      <option value="1" selected>1&times;</option><option value="2">2&times;</option><option value="4">4&times;</option></select>
+  </label>
+  <button class="btn" id="play">&#9654; Play</button>
+  <button class="btn ghost" id="restart">&#8634; Restart</button>
+  <div class="timeline"><input type="range" id="scrub" min="0" max="1000" value="0"><span class="clock" id="clock">0.0 s</span></div>
+  <div class="modenote" id="modeNote"></div>
+</section>
+
+<!-- LIVE -->
+<section id="tab-live">
+  <div class="grid-live">
+    <div class="card stage">
+      <canvas id="stage" height="560"></canvas>
+      <div class="cap">Each dot is one game task. Network motion is shown 12&times; slower so it can be seen; the numbers are the simulated times.
+        <span id="videoNote" hidden> The phone screens show recorded EdgePals gameplay.</span></div>
+    </div>
+    <div class="side">
+      <div class="card">
+        <h3>Live results</h3>
+        <div class="tiles">
+          <div class="tile"><b id="mTasks">0</b><span>tasks processed</span></div>
+          <div class="tile"><b id="mMean">-</b><span>mean response</span></div>
+          <div class="tile"><b id="mP95">-</b><span>p95 response (last 300)</span></div>
+          <div class="tile" id="mMissTile"><b id="mMiss">0</b><span>missed deadlines</span></div>
+        </div>
+        <div style="margin-top:14px" class="share" id="mShare"></div>
+        <div class="legend" id="mShareLegend"></div>
+      </div>
+      <div class="card" id="adaptiveCard" hidden>
+        <h3>Adaptive decision</h3>
+        <div class="formula" id="formula"></div>
+        <div class="scores" id="scores"></div>
+        <p class="muted" style="font-size:12px;margin:10px 0 0">Lowest score wins (among nodes expected to meet the task's deadline).</p>
+      </div>
+      <div class="card chart">
+        <h3>Response time, last 15 s</h3>
+        <canvas id="chart" height="150"></canvas>
+      </div>
+      <div class="card">
+        <h3>Decision log <label class="muted" style="float:right;text-transform:none;letter-spacing:0;font-weight:600">
+          <input type="checkbox" id="logImportant" checked> key tasks only</label></h3>
+        <div class="log" id="log"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section id="tab-compare" hidden>
+  <div class="grid-compare" id="compareGrid"></div>
+</section>
+
+<!-- RESULTS -->
+<section id="tab-results" hidden>
+  <div class="findings" id="findings"></div>
+  <div class="grid-results">
+    <div class="card" style="grid-column:1/-1">
+      <h3>Scaling: what happens when more mobiles join</h3>
+      <p class="note" id="scaleNote" style="margin-top:0"></p>
+      <div class="grid-results" style="margin-top:6px">
+        <div class="linechart"><b style="font-size:13px">Missed deadlines (%)</b><canvas id="scaleMiss" height="260"></canvas></div>
+        <div class="linechart"><b style="font-size:13px">Mean response (ms, log scale)</b><canvas id="scaleResp" height="260"></canvas></div>
+      </div>
+      <div style="margin-top:14px"><b style="font-size:13px">Where Adaptive processes the tasks</b>
+        <div class="bars" id="scaleShare" style="margin-top:10px"></div><div class="legend" id="scaleLegend"></div></div>
+      <div class="legend" id="scaleStratLegend" style="margin-top:14px"></div>
+    </div>
+    <div class="card"><h3>Response time by strategy (mean, | = p95)</h3><div class="bars" id="rResp"></div></div>
+    <div class="card"><h3>Missed deadlines</h3><div class="bars" id="rMiss"></div></div>
+    <div class="card"><h3>Where the tasks were processed</h3><div class="bars" id="rShare"></div><div class="legend" id="rShareLegend"></div></div>
+    <div class="card"><h3>Adaptive weight sweep <span style="text-transform:none">(&alpha; latency, &beta; load, &gamma; bandwidth)</span></h3><div id="rSweep"></div></div>
+    <div class="card" style="grid-column:1/-1"><h3>Repeatability: mean response per seed</h3><div id="rSeeds"></div></div>
+    <div class="card" style="grid-column:1/-1"><h3>Data quality</h3><div id="rQuality"></div></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="tab-how" hidden>
+  <div class="flow">
+    <div class="step" style="background:var(--ink)"><h3>1 &middot; Real game</h3><p>EdgePals races are played and recorded: every position update, jump, collision, power-up, checkpoint and finish.</p></div>
+    <div class="step" style="background:var(--navy)"><h3>2 &middot; Task generator</h3><p>Each event becomes a computing task with a size, a processing cost and a deadline.</p></div>
+    <div class="step" style="background:var(--slate)"><h3>3 &middot; Simulated edge</h3><p>Local phone, two edge servers and a cloud, each with latency, bandwidth, load and failures over time.</p></div>
+    <div class="step" style="background:var(--crimson)"><h3>4 &middot; Strategies</h3><p>Cloud-Only, Nearest-Edge, Load-Based and Adaptive each choose where every task runs.</p></div>
+    <div class="step" style="background:var(--wine)"><h3>5 &middot; Experiment data</h3><p>Every decision and its simulated timing is saved to CSV and shown in this dashboard.</p></div>
+  </div>
+  <div class="grid-results">
+    <div class="card"><h3>Processing places (simulated)</h3><table id="tNodes"></table></div>
+    <div class="card"><h3>Task types (from real game events)</h3><table id="tTasks"></table></div>
+    <div class="card" style="grid-column:1/-1"><h3>Strategies</h3><table id="tStrategies"></table>
+      <p class="note" id="sourceNote" style="margin-top:12px"></p></div>
+  </div>
+</section>
+
+<script src="data.js"></script>
+<script src="sim.js"></script>
+<script>
+"use strict";
+(function () {
+  const D = window.EDGE_DATA;
+  if (!D) { document.body.innerHTML = "<p style='padding:40px'>data.js is missing. Run <code>python build_data.py</code> in this folder first.</p>"; return; }
+
+  // ---------------------------------------------------------------- constants
+  const css = getComputedStyle(document.documentElement);
+  const C = name => css.getPropertyValue(name).trim();
+  const NODE_COLOR = [C("--slate"), C("--peach"), C("--crimson"), C("--wine")];
+  const NODE_STROKE = [C("--slate"), C("--peach-ink"), C("--crimson"), C("--wine")];
+  const NODE_NAME = ["Local", "Edge 1", "Edge 2", "Cloud"];
+  const NODE_WHERE = ["on the phone", "nearby, same city", "regional", "far data centre"];
+  const STRAT = {
+    CloudOnly: { name: "Cloud-Only", what: "Every task is sent to the cloud data centre." },
+    NearestEdge: { name: "Nearest-Edge", what: "Each task goes to the edge server with the lowest network latency." },
+    LoadBased: { name: "Load-Based", what: "Each task goes to the least-loaded edge server." },
+    Adaptive: { name: "Adaptive", what: "Score = α·latency + β·load + γ·(1 − bandwidth) (all normalised); the lowest valid score wins." }
+  };
+  const TYPE_LABEL = { PositionUpdate: "Position", ActionEvent: "Jump/slide", CollisionValidation: "Collision check",
+    CheckpointSync: "Checkpoint", PowerUpEvent: "Power-up", RaceStateUpdate: "Race state", FinishSync: "Finish" };
+  const TYPES = D.taskTypes.map(t => t.type);
+  const KEY_TYPES = new Set(["ActionEvent", "CollisionValidation", "CheckpointSync", "PowerUpEvent", "FinishSync"]);
+  const SLOW = 12;            // network motion slow-down factor for the animation only
+  const SHOW_MS = 160;        // minimum visible time of a dot (race ms), so tiny local tasks still blink
+
+  // ---------------------------------------------------------------- data
+  function decode(cols) {
+    const n = cols.t.length, t = new Float64Array(n);
+    let acc = 0;
+    for (let i = 0; i < n; i++) { acc += cols.t[i]; t[i] = acc; }
+    return {
+      n, t, type: cols.type, mob: cols.mob, node: cols.node, met: cols.met, s: cols.s,
+      resp: cols.resp.map(v => v / 10), lat: cols.lat.map(v => v / 10), load: cols.load.map(v => v / 1000),
+      up: cols.up.map(v => Math.max(0, v / 10)), queue: cols.queue.map(v => Math.max(0, v / 10)), proc: cols.proc.map(v => Math.max(0, v / 10)),
+      duration: n ? t[n - 1] : 0
+    };
+  }
+  const runCache = {};
+  function run(race, key) {
+    const id = race + "::" + key;
+    if (!runCache[id]) { const cols = D.runs[id]; runCache[id] = cols ? decode(cols) : null; }
+    return runCache[id];
+  }
+  const weightKeys = Object.keys(D.runs).filter(k => k.startsWith(D.races[0].id + "::Adaptive|")).map(k => k.split("|")[1]);
+  const defaultWeights = "a" + D.alpha.toFixed(2) + "_b" + D.beta.toFixed(2) + "_g" + D.gamma.toFixed(2);
+  function weightsLabel(w) {
+    const m = /a([\d.]+)_b([\d.]+)_g([\d.]+)/.exec(w); if (!m) return w;
+    const [a, b, g] = [m[1], m[2], m[3]].map(Number);
+    const tag = w === defaultWeights ? " (default)" : a >= .8 ? " (latency first)" : b >= .8 ? " (load first)" : g >= .8 ? " (bandwidth first)" : "";
+    return "α " + a + " · β " + b + " · γ " + g + tag;
+  }
+  function strategyKey(s, w) { return s === "Adaptive" ? "Adaptive|" + w : s; }
+
+  // ---------------------------------------------------------------- scaled re-simulation (sim.js)
+  const STRATS = ["CloudOnly", "NearestEdge", "LoadBased", "Adaptive"];
+  const MAX_PHONES = 32;   // with more mobiles, each drawn phone stands for a group
+  function parseWeights(w) {
+    const m = /a([\d.]+)_b([\d.]+)_g([\d.]+)/.exec(w || "");
+    return m ? { a: +m[1], b: +m[2], g: +m[3] } : { a: D.alpha, b: D.beta, g: D.gamma };
+  }
+  const eventCache = {};
+  let simCache = {};
+  function events(race, N) {
+    const id = race + "|" + N;
+    if (!eventCache[id]) eventCache[id] = EdgeSim.buildStreams(D, Math.max(0, D.races.findIndex(r => r.id === race)), N, run);
+    return eventCache[id];
+  }
+  function simRun(race, key, N, allowLocal) {
+    const id = [race, N, key, allowLocal ? 1 : 0].join("|");
+    if (!simCache[id]) {
+      const [s, w] = key.split("|");
+      simCache[id] = EdgeSim.simulate(D, { strategy: s, weights: parseWeights(w), mobiles: N, seed: 1,
+        events: events(race, N), serverOnly: !allowLocal });
+    }
+    return simCache[id];
+  }
+  function getRun(race, key) { return state.mobiles === 0 ? run(race, key) : simRun(race, key, state.mobiles, state.allowLocal); }
+  function grouping() {
+    const N = state.mobiles || 4, g = Math.ceil(N / MAX_PHONES);
+    return { N, g, groups: Math.ceil(N / g) };
+  }
+
+  // ---------------------------------------------------------------- state
+  const state = { tab: "live", race: D.races[0].id, strategy: "CloudOnly", weights: weightKeys.includes(defaultWeights) ? defaultWeights : weightKeys[0],
+    playing: false, speed: 1, time: 0, last: 0, mobiles: 0, allowLocal: false };
+
+  // A replay = one run plus running statistics up to the current time.
+  function makeReplay(race, key) {
+    const r = getRun(race, key), G = grouping();
+    return { r, key, G, i: 0, count: 0, sum: 0, miss: 0, share: [0, 0, 0, 0], recent: [], lastScore: null, lastScoreNode: -1,
+      lastLoad: [0, 0, 0, 0], lastLoadAt: [-1e9, -1e9, -1e9, -1e9], log: [], flow: new Float32Array(G.groups * 4), points: [] };
+  }
+  function advance(rep, now) {
+    const r = rep.r; if (!r) return;
+    if (now < (rep.lastNow || 0)) { Object.assign(rep, makeReplay(state.race, rep.key)); }
+    rep.lastNow = now;
+    while (rep.i < r.n && r.t[rep.i] <= now) {
+      const i = rep.i++, nd = r.node[i], resp = r.resp[i];
+      rep.count++; rep.sum += resp; rep.share[nd]++;
+      if (!r.met[i]) rep.miss++;
+      rep.recent.push(resp); if (rep.recent.length > 300) rep.recent.shift();
+      rep.points.push(i); if (rep.points.length > 4000) rep.points.splice(0, 1000);
+      rep.lastLoad[nd] = r.load[i]; rep.lastLoadAt[nd] = r.t[i];
+      rep.flow[Math.floor(r.mob[i] / rep.G.g) * 4 + nd] = 1;
+      if (r.s && r.s[i]) { rep.lastScore = r.s[i]; rep.lastScoreNode = nd; }
+      if (!document.getElementById("logImportant").checked || KEY_TYPES.has(TYPES[r.type[i]]) || !r.met[i]) {
+        rep.log.push(i); if (rep.log.length > 7) rep.log.shift();
+      }
+    }
+  }
+  let live = null, compares = [];
+  function rebuild() {
+    live = makeReplay(state.race, strategyKey(state.strategy, state.weights));
+    compares = ["CloudOnly", "NearestEdge", "LoadBased", "Adaptive"].map(s => makeReplay(state.race, strategyKey(s, state.weights)));
+    advance(live, state.time); compares.forEach(c => advance(c, state.time));
+  }
+  function duration() { return Math.max(...[live, ...compares].map(x => x && x.r ? x.r.duration : 0), 1); }
+
+  // ---------------------------------------------------------------- drawing
+  function fitCanvas(cv, h) {
+    const dpr = window.devicePixelRatio || 1, w = cv.clientWidth;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
+      cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv.style.height = h + "px";
+    }
+    const g = cv.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); return { g, w, h };
+  }
+  function roundRect(g, x, y, w, h, r) {
+    g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r);
+    g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
+  }
+  function layout(w, h, compact, G) {
+    const s = compact ? Math.min(1, w / 640) * .78 : Math.min(1.1, w / 900);
+    // Landscape phones in a grid on the left (the game is played in landscape).
+    const rows = Math.min(G.groups, compact ? 4 : 8), cols = Math.ceil(G.groups / rows);
+    const areaW = w * (compact ? .22 : .27), top = h * .02, cellW = areaW / cols, cellH = h * .96 / rows;
+    const label = compact ? 11 : 16;
+    const pw = Math.min(cellW * .86, (cellH - label) * 2), ph = pw / 2;
+    const phones = [];
+    for (let k = 0; k < G.groups; k++) {
+      const c = Math.floor(k / rows), rr = k % rows;
+      phones.push({ x: 8 + cellW * (c + .5), y: top + cellH * (rr + .5) - label / 2 });
+    }
+    const nodes = [null, { x: w * .52, y: h * .25 }, { x: w * .68, y: h * .72 }, { x: w * .88, y: h * .42 }];
+    return { s, phones, nodes, pw, ph, label };
+  }
+  function drawCover(g, v, x, y, w, h) {
+    const vw = v.videoWidth, vh = v.videoHeight;
+    if (!vw || !vh) return;
+    const scale = Math.max(w / vw, h / vh), sw = w / scale, sh = h / scale;
+    g.drawImage(v, (vw - sw) / 2, (vh - sh) / 2, sw, sh, x, y, w, h);
+  }
+
+  // ---------------------------------------------------------------- recorded gameplay on the phone screens
+  // media/gameplay.mp4 is real EdgePals gameplay. Four copies play at staggered points, so
+  // neighbouring phones show different moments of a race. Without the file the screens stay plain.
+  const videos = [];
+  (function loadVideos() {
+    const first = document.createElement("video");
+    first.src = "media/gameplay.mp4"; first.muted = true; first.loop = true; first.playsInline = true; first.preload = "auto";
+    first.addEventListener("loadeddata", () => {
+      const dur = first.duration || 30;
+      videos.push(first);
+      for (let k = 1; k < 4; k++) {
+        const v = document.createElement("video");
+        v.src = first.src; v.muted = true; v.loop = true; v.playsInline = true; v.preload = "auto";
+        v.addEventListener("loadeddata", () => { v.currentTime = dur * k / 4; videos.push(v); syncVideos(); }, { once: true });
+      }
+      syncVideos();
+      $("videoNote").hidden = false;
+    }, { once: true });
+  })();
+  function videoFor(m) {
+    if (!videos.length) return null;
+    const v = videos[m % videos.length];
+    return v.readyState >= 2 ? v : null;
+  }
+  function syncVideos() {
+    videos.forEach(v => { if (state.playing) v.play().catch(() => {}); else v.pause(); });
+  }
+  function bez(a, b, t, bend) {
+    const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2 - bend;
+    const u = 1 - t;
+    return { x: u * u * a.x + 2 * u * t * mx + t * t * b.x, y: u * u * a.y + 2 * u * t * my + t * t * b.y };
+  }
+  function phoneEdge(p, L) { return { x: p.x + L.pw / 2, y: p.y }; }
+  function nodeEdge(n, L) { return { x: n.x - 74 * L.s, y: n.y }; }
+
+  function drawScene(cv, rep, h, compact) {
+    const { g, w } = fitCanvas(cv, h);
+    g.clearRect(0, 0, w, h);
+    const G = rep.G, L = layout(w, h, compact, G), s = L.s, now = state.time, r = rep.r;
+    if (!r) { g.fillStyle = C("--muted"); g.font = "14px Segoe UI"; g.fillText("No data for this run.", 20, 30); return; }
+
+    // links (one per drawn phone and server)
+    const thin = G.groups > 8 ? .6 : 1;
+    for (let m = 0; m < G.groups; m++) for (let n = 1; n < 4; n++) {
+      const a = phoneEdge(L.phones[m], L), b = nodeEdge(L.nodes[n], L), f = rep.flow[m * 4 + n];
+      g.strokeStyle = f > .02 ? hexA(NODE_STROKE[n], .12 + .4 * f) : "#EEEFF3";
+      g.lineWidth = (f > .02 ? 1 + 2.2 * f : 1) * Math.max(.8, s) * thin;
+      g.beginPath(); g.moveTo(a.x, a.y);
+      g.quadraticCurveTo((a.x + b.x) / 2, (a.y + b.y) / 2 - 30 * s, b.x, b.y); g.stroke();
+    }
+
+    // dots: tasks whose (slowed) lifetime covers "now"; with many mobiles one in G.g is drawn
+    const lookBack = 260 * SLOW;
+    let lo = rep.i; while (lo > 0 && r.t[lo - 1] > now - lookBack) lo--;
+    const busyLocal = new Uint16Array(G.groups);
+    const maxLife = r.resp.length ? 3000 * SLOW : 0;
+    for (let i = lo; i < rep.i; i++) {
+      const life = Math.min(maxLife, Math.max(SHOW_MS, r.resp[i] * SLOW)), age = now - r.t[i];
+      if (age < 0 || age > life) continue;
+      const p = age / life, nd = r.node[i], mob = Math.floor(r.mob[i] / G.g);
+      if (nd === 0) { busyLocal[mob]++; continue; }
+      if (G.g > 1 && i % G.g) continue;
+      const size = (2.2 + Math.log2(1 + D.taskTypes[r.type[i]].payloadBytes / 64) * 1.1) * Math.max(.75, s) * (G.groups > 8 ? .8 : 1);
+      let pos, alpha = 1;
+      const total = Math.max(.001, r.resp[i]), net = Math.max(0, total - r.up[i] - r.queue[i] - r.proc[i]);
+      const out = (r.up[i] + net / 2) / total, at = (r.queue[i] + r.proc[i]) / total;
+      const a = phoneEdge(L.phones[mob], L), b = nodeEdge(L.nodes[nd], L);
+      if (p < out) pos = bez(a, b, p / out, 30 * s);
+      else if (p < out + at) pos = b;
+      else { pos = bez(a, b, 1 - (p - out - at) / Math.max(.001, 1 - out - at), 30 * s); alpha = .35; }
+      g.globalAlpha = alpha;
+      g.fillStyle = NODE_COLOR[nd]; g.strokeStyle = r.met[i] ? "#fff" : C("--crimson");
+      g.lineWidth = r.met[i] ? 1.2 : 2.4;
+      g.beginPath(); g.arc(pos.x, pos.y, size, 0, Math.PI * 2); g.fill(); g.stroke();
+    }
+    g.globalAlpha = 1;
+
+    // phones: landscape, each showing the game (recorded gameplay) when available
+    for (let m = 0; m < G.groups; m++) {
+      const p = L.phones[m], pw = L.pw, ph = L.ph, x = p.x - pw / 2, y = p.y - ph / 2;
+      g.fillStyle = C("--ink"); roundRect(g, x, y, pw, ph, Math.max(4, ph * .18)); g.fill();
+      const inset = Math.max(2, ph * .07), sx = x + inset * 2, sy = y + inset, sw = pw - inset * 4, sh = ph - inset * 2;
+      const vid = videoFor(m);
+      g.save(); roundRect(g, sx, sy, sw, sh, Math.max(2, ph * .06)); g.clip();
+      if (vid) drawCover(g, vid, sx, sy, sw, sh);
+      else { g.fillStyle = C("--navy"); g.fillRect(sx, sy, sw, sh); g.fillStyle = hexA("#FFFFFF", .25);
+        g.font = `700 ${Math.round(sh * .3)}px Segoe UI`; g.textAlign = "center"; g.fillText("EdgePals", p.x, p.y + sh * .1); }
+      g.restore();
+      // the phone's own CPU is busy with a task (local processing)
+      if (busyLocal[m]) {
+        const bx = x + pw - inset * 2.2, by = y + inset * 2.2, br = Math.max(3, ph * .13);
+        g.fillStyle = C("--peach"); g.beginPath(); g.arc(bx, by, br, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = hexA(C("--peach"), .55); g.lineWidth = 2; g.beginPath(); g.arc(bx, by, br + 2 + (now / 80 % 5), 0, Math.PI * 2); g.stroke();
+      }
+      const first = m * G.g + 1, last = Math.min(G.N, (m + 1) * G.g);
+      g.fillStyle = C("--ink"); g.textAlign = "center";
+      g.font = `700 ${Math.round(Math.min(L.label * .72, compact ? 10 : 12))}px Segoe UI`;
+      const name = G.g > 1 ? first + "–" + last : (compact || G.groups > 8 ? "M" : "Mobile ") + first;
+      g.fillText(name, p.x, y + ph + L.label * .78);
+    }
+
+    // nodes
+    for (let n = 1; n < 4; n++) {
+      const c = L.nodes[n], bw = 148 * s, bh = (compact ? 70 : 92) * s, x = c.x - bw / 2, y = c.y - bh / 2;
+      const cfg = D.nodes[n], recent = now - rep.lastLoadAt[n] < 2500, load = recent ? rep.lastLoad[n] : null;
+      g.fillStyle = "#fff"; g.strokeStyle = NODE_STROKE[n]; g.lineWidth = 2;
+      roundRect(g, x, y, bw, bh, 12 * s); g.fill(); g.stroke();
+      g.fillStyle = NODE_COLOR[n]; roundRect(g, x, y, bw, 22 * s, 12 * s); g.fill(); g.fillRect(x, y + 12 * s, bw, 10 * s);
+      g.fillStyle = n === 1 ? C("--ink") : "#fff"; g.font = `700 ${Math.round(12.5 * s)}px Segoe UI`; g.textAlign = "left";
+      g.fillText((n === 3 ? "☁ " : "▦ ") + NODE_NAME[n], x + 10 * s, y + 15.5 * s);
+      g.fillStyle = C("--muted"); g.font = `600 ${Math.round(10.5 * s)}px Segoe UI`;
+      g.fillText(NODE_WHERE[n] + " · " + cfg.oneWayLatencyMs + " ms", x + 10 * s, y + 36 * s);
+      // load bar
+      const lx = x + 10 * s, ly = y + 46 * s, lw = bw - 20 * s;
+      g.fillStyle = "#EEF0F4"; roundRect(g, lx, ly, lw, 8 * s, 4 * s); g.fill();
+      if (load !== null) { g.fillStyle = load > .8 ? C("--crimson") : NODE_STROKE[n]; roundRect(g, lx, ly, Math.max(4, lw * Math.min(1, load)), 8 * s, 4 * s); g.fill(); }
+      if (!compact) {
+        g.fillStyle = C("--ink"); g.font = `600 ${Math.round(11 * s)}px Segoe UI`;
+        // Load = background load + queued work (100 ms of backlog per slot = +100%), so it can pass 100%.
+        g.fillStyle = load !== null && load > 1 ? C("--crimson") : C("--ink");
+        g.fillText(load === null ? "idle" : load > 1 ? "overloaded" : "load " + Math.round(load * 100) + "%", x + 10 * s, y + 72 * s);
+        g.textAlign = "right"; g.fillStyle = C("--muted");
+        g.fillText(rep.share[n] + " tasks", x + bw - 10 * s, y + 72 * s); g.textAlign = "left";
+      }
+    }
+    // decay flow highlights
+    for (let k = 0; k < rep.flow.length; k++) rep.flow[k] *= .93;
+  }
+  function hexA(hex, a) {
+    const v = hex.replace("#", ""), n = parseInt(v.length === 3 ? v.split("").map(c => c + c).join("") : v, 16);
+    return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${a})`;
+  }
+
+  // ---------------------------------------------------------------- side panels
+  const $ = id => document.getElementById(id);
+  const fmt = v => v.toFixed(1) + " ms";
+  function p95(arr) { if (!arr.length) return 0; const s = arr.slice().sort((a, b) => a - b); return s[Math.min(s.length - 1, Math.floor(s.length * .95))]; }
+  function shareBar(el, legendEl, share) {
+    const total = share.reduce((a, b) => a + b, 0) || 1;
+    el.innerHTML = share.map((v, n) => `<div style="width:${(v / total * 100).toFixed(2)}%;background:${NODE_COLOR[n]}"></div>`).join("");
+    if (legendEl) legendEl.innerHTML = share.map((v, n) => `<span><i style="background:${NODE_COLOR[n]}"></i>${NODE_NAME[n]} ${(v / total * 100).toFixed(1)}%</span>`).join("");
+  }
+  function updateSide() {
+    const rep = live, r = rep.r; if (!r) return;
+    $("mTasks").textContent = rep.count.toLocaleString();
+    $("mMean").textContent = rep.count ? fmt(rep.sum / rep.count) : "-";
+    $("mP95").textContent = rep.recent.length ? fmt(p95(rep.recent)) : "-";
+    $("mMiss").textContent = rep.miss + (rep.count ? "  (" + (rep.miss / rep.count * 100).toFixed(2) + "%)" : "");
+    $("mMissTile").classList.toggle("alert", rep.miss > 0);
+    shareBar($("mShare"), $("mShareLegend"), rep.share);
+
+    $("log").innerHTML = rep.log.slice().reverse().map(i =>
+      `<div class="${r.met[i] ? "" : "miss"}"><span>${(r.t[i] / 1000).toFixed(2)} s</span><span>Mobile ${r.mob[i] + 1}</span>` +
+      `<span>${TYPE_LABEL[TYPES[r.type[i]]] || TYPES[r.type[i]]} &rarr; <span class="pill" style="background:${NODE_STROKE[r.node[i]]}">${NODE_NAME[r.node[i]]}</span></span>` +
+      `<span style="text-align:right">${r.resp[i].toFixed(1)} ms ${r.met[i] ? "✓" : "✗"}</span></div>`).join("") ||
+      `<div><span></span><span></span><span class="muted">Press Play to start the race replay.</span><span></span></div>`;
+
+    const adaptive = state.strategy === "Adaptive";
+    $("adaptiveCard").hidden = !adaptive;
+    if (adaptive) {
+      const m = /a([\d.]+)_b([\d.]+)_g([\d.]+)/.exec(state.weights) || [0, D.alpha, D.beta, D.gamma];
+      $("formula").innerHTML = `Score(j) = <b>${(+m[1]).toFixed(2)}</b>&middot;Latency(j) + <b>${(+m[2]).toFixed(2)}</b>&middot;Load(j)<br>` +
+        `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ <b>${(+m[3]).toFixed(2)}</b>&middot;(1 &minus; Bandwidth(j))`;
+      const sc = rep.lastScore;
+      const winScore = sc && rep.lastScoreNode >= 0 ? sc[rep.lastScoreNode] : null;
+      $("scores").innerHTML = sc ? sc.map((v, n) => {
+        const ok = v >= 0, val = ok ? v / 1000 : null, win = n === rep.lastScoreNode;
+        // A lower score that did not win was rejected: its estimated response would miss the deadline.
+        const rejected = ok && !win && winScore !== null && v < winScore;
+        return `<div class="row ${win ? "win" : ""}"><span>${NODE_NAME[n]}${win ? " ★" : ""}</span>` +
+          `<div class="bar"><div style="width:${ok ? Math.max(3, val * 100) : 0}%;background:${NODE_COLOR[n]};opacity:${rejected ? .35 : 1}"></div></div>` +
+          `<span style="text-align:right">${ok ? val.toFixed(3) : "n/a"}</span></div>` +
+          (rejected ? `<div style="grid-column:1/-1;margin:-4px 0 2px 66px;font-size:11px;color:var(--crimson)">skipped: estimated response would miss this task's deadline</div>` : "");
+      }).join("") : `<span class="muted">Waiting for the first decision...</span>`;
+    }
+    drawChart(rep);
+  }
+  function drawChart(rep) {
+    const cv = $("chart"), { g, w, h } = fitCanvas(cv, 150), r = rep.r;
+    g.clearRect(0, 0, w, h);
+    const span = 15000, t1 = state.time, t0 = t1 - span, maxY = 260;
+    g.strokeStyle = "#EEF0F4"; g.fillStyle = C("--muted"); g.font = "600 10px Segoe UI"; g.lineWidth = 1;
+    [50, 100, 150, 200, 250].forEach(v => { const y = h - 14 - (v / maxY) * (h - 24); g.beginPath(); g.moveTo(30, y); g.lineTo(w, y); g.stroke(); g.fillText(v, 2, y + 3); });
+    for (let k = rep.points.length - 1; k >= 0; k--) {
+      const i = rep.points[k]; if (r.t[i] < t0) break;
+      const x = 30 + (r.t[i] - t0) / span * (w - 32), y = h - 14 - Math.min(maxY, r.resp[i]) / maxY * (h - 24);
+      g.fillStyle = r.met[i] ? NODE_COLOR[r.node[i]] : C("--crimson");
+      g.fillRect(x - 1.5, y - 1.5, 3, 3);
+    }
+    g.fillStyle = C("--muted"); g.fillText("ms", 2, 10); g.fillText("now", w - 22, h - 2);
+  }
+
+  // ---------------------------------------------------------------- compare tab
+  function buildCompare() {
+    $("compareGrid").innerHTML = compares.map((c, k) => {
+      const s = ["CloudOnly", "NearestEdge", "LoadBased", "Adaptive"][k];
+      return `<div class="card mini"><h2>${STRAT[s].name} <small>${s === "Adaptive" ? weightsLabel(state.weights) : STRAT[s].what}</small></h2>` +
+        `<canvas id="cmp${k}" height="300"></canvas><div class="nums"><div><b id="cm${k}">-</b><span>mean response</span></div>` +
+        `<div><b id="cx${k}">0</b><span>missed deadlines</span></div><div><b id="cn${k}">0</b><span>tasks</span></div></div>` +
+        `<div class="share" id="cs${k}" style="margin-top:10px"></div></div>`;
+    }).join("");
+  }
+  function updateCompare() {
+    compares.forEach((c, k) => {
+      drawScene($("cmp" + k), c, 300, true);
+      $("cm" + k).textContent = c.count ? fmt(c.sum / c.count) : "-";
+      $("cx" + k).textContent = c.miss;
+      $("cn" + k).textContent = c.count.toLocaleString();
+      shareBar($("cs" + k), null, c.share);
+    });
+  }
+
+  // ---------------------------------------------------------------- results tab
+  function buildResults() {
+    const all = D.summary.filter(r => r.scope === "all");
+    const main = ["CloudOnly", "NearestEdge", "LoadBased", "Adaptive"].map(s =>
+      all.find(r => r.strategy === s && (s !== "Adaptive" || r.weights === defaultWeights)) || all.find(r => r.strategy === s)).filter(Boolean);
+    const label = r => STRAT[r.strategy].name + (r.strategy === "Adaptive" && r.weights !== defaultWeights ? " " + weightsLabel(r.weights) : "");
+    const color = s => ({ CloudOnly: C("--wine"), NearestEdge: C("--peach-ink"), LoadBased: C("--slate"), Adaptive: C("--crimson") })[s];
+    const maxResp = Math.max(...main.map(r => +r.sim_p95_response_ms));
+    $("rResp").innerHTML = main.map(r => `<div class="row"><span>${label(r)}</span><div class="track">` +
+      `<div style="width:${(+r.sim_mean_response_ms / maxResp * 100).toFixed(1)}%;background:${color(r.strategy)}"></div>` +
+      `<div class="p95" style="width:${(+r.sim_p95_response_ms / maxResp * 100).toFixed(1)}%"></div></div>` +
+      `<span class="val">${(+r.sim_mean_response_ms).toFixed(1)} ms</span></div>`).join("");
+    const maxMiss = Math.max(...main.map(r => +r.sim_deadline_miss_pct), .01);
+    $("rMiss").innerHTML = main.map(r => `<div class="row"><span>${label(r)}</span><div class="track">` +
+      `<div style="width:${Math.max(.6, +r.sim_deadline_miss_pct / maxMiss * 100).toFixed(1)}%;background:${color(r.strategy)}"></div></div>` +
+      `<span class="val">${(+r.sim_deadline_miss_pct).toFixed(3)}%</span></div>`).join("");
+    const shares = r => [r.share_local, r.share_edge1, r.share_edge2, r.share_cloud].map(Number);
+    $("rShare").innerHTML = main.map(r => `<div class="row"><span>${label(r)}</span><div class="stack">` +
+      shares(r).map((v, n) => `<div title="${NODE_NAME[n]} ${(v * 100).toFixed(1)}%" style="width:${v * 100}%;background:${NODE_COLOR[n]}"></div>`).join("") +
+      `</div><span class="val">${(r.tasks / 1).toLocaleString()} tasks</span></div>`).join("");
+    $("rShareLegend").innerHTML = NODE_NAME.map((n, k) => `<span><i style="background:${NODE_COLOR[k]}"></i>${n}</span>`).join("");
+
+    const sweep = all.filter(r => r.strategy === "Adaptive");
+    $("rSweep").innerHTML = `<table><tr><th>Weights</th><th>Mean</th><th>p95</th><th>Missed</th><th>Where</th></tr>` +
+      sweep.map(r => `<tr><td>${weightsLabel(r.weights)}</td><td>${(+r.sim_mean_response_ms).toFixed(1)} ms</td>` +
+        `<td>${(+r.sim_p95_response_ms).toFixed(1)} ms</td><td>${(+r.sim_deadline_miss_pct).toFixed(3)}%</td>` +
+        `<td style="width:34%"><div class="stack" style="height:14px">${shares(r).map((v, n) => `<div style="width:${v * 100}%;background:${NODE_COLOR[n]}"></div>`).join("")}</div></td></tr>`).join("") + `</table>`;
+
+    const seeds = D.summary.filter(r => r.scope === "seed");
+    const seedList = [...new Set(seeds.map(r => r.seed))];
+    $("rSeeds").innerHTML = `<table><tr><th>Strategy</th>${seedList.map(s => `<th>Seed ${s}</th>`).join("")}<th>Spread</th></tr>` +
+      main.map(m => { const rows = seeds.filter(r => r.strategy === m.strategy && r.weights === m.weights);
+        const v = rows.map(r => +r.sim_mean_response_ms); const spread = v.length ? Math.max(...v) - Math.min(...v) : 0;
+        return `<tr><td>${label(m)}</td>${seedList.map(s => { const r = rows.find(x => x.seed === s); return `<td>${r ? (+r.sim_mean_response_ms).toFixed(1) + " ms" : "-"}</td>`; }).join("")}<td>${spread.toFixed(1)} ms</td></tr>`; }).join("") +
+      `</table><p class="note">Each seed changes the simulated network (jitter, load waves, bursts and failures); the race events stay the same. Small spreads mean the comparison is stable, not luck.</p>`;
+
+    // Data quality: rows excluded (creation time recorded as 0) and their effect on the runner's own summary.
+    const excluded = Object.values(D.anomalies || {}).reduce((a, b) => a + b, 0);
+    const totalRows = all.reduce((a, r) => a + Number(r.tasks), 0) + excluded;
+    const recAll = (D.recordedSummary || []).filter(r => r.scope === "all");
+    $("rQuality").innerHTML = `<p class="note">All results on this page are recomputed from <code>tasks.csv</code> (${totalRows.toLocaleString()} task rows, ` +
+      `5 seeds). <b>${excluded} rows (${(excluded / totalRows * 100).toFixed(3)}%) are excluded</b>: they are jump/slide tasks whose creation time was ` +
+      `recorded as 0 although they happened later in the race, so the simulator counted the whole gap (15-70 s) as queue waiting. ` +
+      `Rule: ${D.anomalyRule}. They were already present in the runner's own summary, shown here for comparison.</p>` +
+      `<table><tr><th>Strategy</th><th>Mean (runner summary)</th><th>Mean (clean)</th><th>Missed (runner summary)</th><th>Missed (clean)</th><th>Rows excluded</th></tr>` +
+      main.map(m => { const rec = recAll.find(r => r.strategy === m.strategy && r.weights === m.weights);
+        const key = m.strategy === "Adaptive" ? "Adaptive|" + m.weights : m.strategy;
+        return `<tr><td>${label(m)}</td><td>${rec ? (+rec.sim_mean_response_ms).toFixed(1) + " ms" : "-"}</td><td><b>${(+m.sim_mean_response_ms).toFixed(1)} ms</b></td>` +
+          `<td>${rec ? (+rec.sim_deadline_miss_pct).toFixed(3) + "%" : "-"}</td><td><b>${(+m.sim_deadline_miss_pct).toFixed(3)}%</b></td><td>${(D.anomalies || {})[key] || 0}</td></tr>`; }).join("") +
+      `</table>`;
+
+    const get = s => main.find(r => r.strategy === s);
+    const cloud = get("CloudOnly"), near = get("NearestEdge"), load = get("LoadBased"), ad = get("Adaptive");
+    const best = main.slice().sort((a, b) => a.sim_mean_response_ms - b.sim_mean_response_ms)[0];
+    const cut = cloud && best ? (1 - best.sim_mean_response_ms / cloud.sim_mean_response_ms) * 100 : 0;
+    $("findings").innerHTML = [
+      cloud && best ? `<div class="finding"><b>${cut.toFixed(0)}% faster</b><p>${STRAT[best.strategy].name} answers in ${(+best.sim_mean_response_ms).toFixed(1)} ms on average versus ${(+cloud.sim_mean_response_ms).toFixed(1)} ms for Cloud-Only: the edge is close to the players.</p></div>` : "",
+      cloud && near ? `<div class="finding"><b>${(+cloud.sim_deadline_miss_pct).toFixed(1)}% &rarr; ${+near.sim_deadline_miss_pct === 0 ? "0" : (+near.sim_deadline_miss_pct).toFixed(2)}%</b><p>Missed deadlines from Cloud-Only to Nearest-Edge. Fast tasks such as jumps (80 ms deadline) and position updates (100 ms) cannot wait for a far data centre.</p></div>` : "",
+      load ? `<div class="finding"><b>${(load.share_edge1 * 100).toFixed(0)}% / ${(load.share_edge2 * 100).toFixed(0)}%</b><p>Load-Based spreads work across Edge 1 and Edge 2 at ${(+load.sim_mean_response_ms).toFixed(1)} ms, so neither server becomes a hot spot.</p></div>` : "",
+      ad ? `<div class="finding"><b>p95 ${(+ad.sim_p95_response_ms).toFixed(0)} ms</b><p>Adaptive (default weights) keeps ${(ad.share_local * 100).toFixed(0)}% of tasks on the phone: zero network latency wins the score, but the phone's slow CPU makes a long tail. Adding a processing-time term to the score would fix this.</p></div>` : ""
+    ].join("");
+  }
+
+  // ---------------------------------------------------------------- how-it-works tab
+  function buildHow() {
+    $("tNodes").innerHTML = `<tr><th>Place</th><th>Where</th><th>One-way latency</th><th>Bandwidth</th><th>Speed</th><th>Load pattern</th></tr>` +
+      D.nodes.map((n, k) => `<tr><td><span class="pill" style="background:${NODE_STROKE[k]}">${NODE_NAME[k]}</span></td><td>${n.distance}</td>` +
+        `<td>${+n.oneWayLatencyMs.toFixed(1)} &plusmn; ${+n.jitterMs.toFixed(1)} ms</td><td>${+n.bandwidthMbps.toFixed(1)} Mbps</td>` +
+        `<td>${+n.computeSpeed.toFixed(2)}&times; (${n.capacity} at once)</td>` +
+        `<td>${n.loadPattern}, base ${Math.round(n.loadBase * 100)}%${n.failureProbabilityPerSecond ? ", can fail" : ""}</td></tr>`).join("");
+    $("tTasks").innerHTML = `<tr><th>Task</th><th>Size</th><th>Compute</th><th>Deadline</th></tr>` +
+      D.taskTypes.map(t => `<tr><td>${TYPE_LABEL[t.type] || t.type}</td><td>${t.payloadBytes} B</td><td>${t.computeMs} ms</td><td>${t.deadlineMs} ms</td></tr>`).join("");
+    $("tStrategies").innerHTML = `<tr><th>Strategy</th><th>How it decides</th></tr>` +
+      Object.keys(STRAT).map(s => `<tr><td><b>${STRAT[s].name}</b></td><td>${STRAT[s].what}</td></tr>`).join("");
+    $("sourceNote").innerHTML = `<b>Honest scope.</b> No task is sent to a real server: the edge environment is simulated by the EdgePals experiment runner. ` +
+      `The tasks come from real recorded races. Data: <code>${D.source}</code>, live replay seed ${D.seed}, results over seeds ${D.seeds.join(", ")}. ` +
+      `${D.note}`;
+  }
+
+  // ---------------------------------------------------------------- scaling (Results tab)
+  const SCALE_N = [4, 8, 16, 32, 64, 96, 128, 192, 256];
+  const STRAT_COLOR = { CloudOnly: C("--wine"), NearestEdge: C("--peach-ink"), LoadBased: C("--slate"), Adaptive: C("--crimson") };
+  let scaling = null, scalingBusy = false;
+  function computeScaling() {
+    if (scaling || scalingBusy) return;
+    scalingBusy = true;
+    const race = state.race, res = {}, jobs = [];
+    SCALE_N.forEach(N => STRATS.forEach(s => jobs.push([N, s])));
+    let k = 0;
+    $("scaleNote").textContent = "Re-simulating " + SCALE_N.join(", ") + " mobiles for all four strategies...";
+    (function step() {
+      const t0 = performance.now();
+      while (k < jobs.length && performance.now() - t0 < 100) {
+        const [N, s] = jobs[k++];
+        const out = EdgeSim.simulate(D, { strategy: s, weights: parseWeights(defaultWeights), mobiles: N, seed: 1, events: events(race, N), serverOnly: true });
+        (res[s] = res[s] || {})[N] = EdgeSim.summarize(out);
+        if (STRATS.indexOf(s) === STRATS.length - 1 && N !== state.mobiles) delete eventCache[race + "|" + N];   // free memory
+      }
+      drawScaling(res, race, k >= jobs.length);
+      if (k < jobs.length) setTimeout(step, 0); else { scaling = res; scalingBusy = false; }
+    })();
+  }
+  function lineChart(cv, series, opts) {
+    const { g, w, h } = fitCanvas(cv, 260);
+    g.clearRect(0, 0, w, h);
+    const padL = 56, padR = 16, padT = 12, padB = 34, W = w - padL - padR, H = h - padT - padB;
+    const X = i => padL + i / (SCALE_N.length - 1) * W;
+    const Y = v => {
+      if (opts.log) {
+        const lo = Math.log10(opts.min), hi = Math.log10(opts.max), lv = Math.log10(Math.min(opts.max, Math.max(opts.min, v)));
+        return padT + H - (lv - lo) / (hi - lo) * H;
+      }
+      return padT + H - Math.min(opts.max, v) / opts.max * H;
+    };
+    g.font = "600 11px Segoe UI"; g.lineWidth = 1;
+    opts.ticks.forEach(t => {
+      const y = Y(t); g.strokeStyle = "#EEF0F4"; g.beginPath(); g.moveTo(padL, y); g.lineTo(w - padR, y); g.stroke();
+      g.fillStyle = C("--muted"); g.textAlign = "right"; g.fillText(opts.fmt(t), padL - 8, y + 4);
+    });
+    g.textAlign = "center";
+    SCALE_N.forEach((n, i) => g.fillText(n, X(i), h - 16));
+    g.fillText("mobiles", padL + W / 2, h - 2);
+    if (opts.band) {   // shade the range the edge servers can still handle
+      g.fillStyle = hexA(C("--peach"), .12);
+      const x1 = X(opts.band); g.fillRect(padL, padT, x1 - padL, H);
+    }
+    series.forEach(sr => {
+      g.strokeStyle = sr.color; g.lineWidth = 2.5; g.setLineDash(sr.dash || []); g.beginPath();
+      let started = false;
+      SCALE_N.forEach((n, i) => { const v = sr.values[n]; if (v == null) return; const x = X(i), y = Y(v);
+        if (!started) { g.moveTo(x, y); started = true; } else g.lineTo(x, y); });
+      g.stroke(); g.setLineDash([]);
+      SCALE_N.forEach((n, i) => { const v = sr.values[n]; if (v == null) return;
+        g.fillStyle = "#fff"; g.beginPath(); g.arc(X(i), Y(v), 4, 0, Math.PI * 2); g.fill();
+        g.strokeStyle = sr.color; g.lineWidth = 2; g.stroke(); });
+    });
+  }
+  function drawScaling(res, race, done) {
+    const series = metric => STRATS.map(s => ({ color: STRAT_COLOR[s], dash: s === "CloudOnly" ? [7, 5] : null, values: Object.fromEntries(Object.entries(res[s] || {}).map(([n, v]) => [n, metric(v)])) }));
+    // Last size at which Nearest-Edge still met nearly every deadline: the edge "comfort zone".
+    const near = res.NearestEdge || {};
+    let band = 0;
+    SCALE_N.forEach((n, i) => { if (near[n] && near[n].missPct < 1) band = i; });
+    lineChart($("scaleMiss"), series(v => v.missPct), { max: 100, ticks: [0, 25, 50, 75, 100], fmt: t => t + "%", band });
+    lineChart($("scaleResp"), series(v => v.mean), { log: true, min: 10, max: 1e6, ticks: [10, 100, 1e3, 1e4, 1e5, 1e6],
+      fmt: t => t >= 1000 ? (t / 1000) + " s" : t + " ms", band });
+    $("scaleStratLegend").innerHTML = STRATS.map(s => `<span><i style="background:${STRAT_COLOR[s]}"></i>${STRAT[s].name}${s === "CloudOnly" ? " (dashed)" : ""}</span>`).join("") +
+      `<span><i style="background:${hexA(C("--peach"), .35)}"></i>shaded: edge servers keep up</span>`;
+    const ad = res.Adaptive || {};
+    $("scaleShare").innerHTML = SCALE_N.filter(n => ad[n]).map(n => `<div class="row"><span>${n} mobiles</span><div class="stack">` +
+      ad[n].share.map((v, k) => `<div title="${NODE_NAME[k]} ${(v * 100).toFixed(1)}%" style="width:${v * 100}%;background:${NODE_COLOR[k]}"></div>`).join("") +
+      `</div><span class="val">${(ad[n].share[3] * 100).toFixed(0)}% cloud</span></div>`).join("");
+    $("scaleLegend").innerHTML = NODE_NAME.map((n, k) => `<span><i style="background:${NODE_COLOR[k]}"></i>${n}</span>`).join("");
+    if (!done) return;
+    const first = (s, test) => { const hit = SCALE_N.find(n => res[s][n] && test(res[s][n])); return hit || null; };
+    const nearFail = first("NearestEdge", v => v.missPct > 50), loadFail = first("LoadBased", v => v.missPct > 50);
+    const top = SCALE_N[SCALE_N.length - 1], adTop = ad[top], cloudTop = res.CloudOnly[top];
+    const raceName = (D.races.find(r => r.id === race) || {}).name || race;
+    $("scaleNote").innerHTML = `Re-simulated in this browser with the EdgePals edge model (race: ${raceName}; every mobile replays a real racer's tasks; ` +
+      `Edge 1, Edge 2 and the Cloud are shared; servers handle the multiplayer sync tasks). ` +
+      `<b>Nearest-Edge collapses at ${nearFail || "&gt;" + top} mobiles and Load-Based at ${loadFail || "&gt;" + top}</b>: their edge servers queue up without limit. ` +
+      `<b>Adaptive moves work to the Cloud as the edges fill</b> (${(adTop.share[3] * 100).toFixed(0)}% of tasks at ${top} mobiles) and keeps missed deadlines at ` +
+      `${adTop.missPct.toFixed(1)}%. Cloud-Only stays near ${cloudTop.mean.toFixed(0)} ms at every size but always misses ${cloudTop.missPct.toFixed(1)}% ` +
+      `(jump and position deadlines are shorter than the cloud round trip).`;
+  }
+
+  // ---------------------------------------------------------------- controls
+  $("race").innerHTML = D.races.map(r => `<option value="${r.id}">${r.name}</option>`).join("");
+  $("weights").innerHTML = weightKeys.map(w => `<option value="${w}" ${w === state.weights ? "selected" : ""}>${weightsLabel(w)}</option>`).join("");
+  // Re-simulating many mobiles takes a moment: show a note first, then compute.
+  function reload(resetTime) {
+    if (resetTime) state.time = 0;
+    $("modeNote").innerHTML = state.mobiles ? `<span class="tag" style="background:var(--slate)">SIMULATING</span>Re-simulating ${state.mobiles} mobiles...` : "";
+    setTimeout(() => { rebuild(); buildCompare(); updateModeNote(); }, 30);
+  }
+  function updateModeNote() {
+    const N = state.mobiles, G = grouping();
+    $("localCtl").hidden = N === 0;
+    $("modeNote").innerHTML = N === 0
+      ? `<span class="tag" style="background:var(--navy)">RECORDED</span>Exact replay of the Unity experiment output: the 4 racers of a real EdgePals race (seed ${D.seed}). ` +
+        `In this single-phone recording the four racers share one phone's CPU ("Local").`
+      : `<span class="tag" style="background:var(--crimson)">RE-SIMULATED &middot; ${N} MOBILES</span>Computed in this browser with the EdgePals edge model ` +
+        `(same node parameters): every mobile replays a real racer's task stream; <b>Edge 1, Edge 2 and the Cloud are shared by all mobiles</b>` +
+        (state.allowLocal ? ", and each phone may also use its own CPU." : "; the game's multiplayer sync tasks are handled by servers, not by the phones.") +
+        (G.g > 1 ? ` Each drawn phone stands for ${G.g} mobiles; one in ${G.g} tasks is drawn.` : "");
+  }
+  $("race").onchange = e => { state.race = e.target.value; simCache = {}; scaling = null; reload(true); };
+  $("mobiles").onchange = e => { state.mobiles = +e.target.value; simCache = {}; reload(true); };
+  $("allowLocal").onchange = e => { state.allowLocal = e.target.checked; simCache = {}; reload(false); };
+  $("weights").onchange = e => { state.weights = e.target.value; rebuild(); buildCompare(); };
+  $("speed").onchange = e => { state.speed = +e.target.value; };
+  document.querySelectorAll("#strategy button").forEach(b => b.onclick = () => {
+    document.querySelectorAll("#strategy button").forEach(x => x.classList.toggle("on", x === b));
+    state.strategy = b.dataset.s; $("weightsCtl").hidden = state.strategy !== "Adaptive" && state.tab !== "compare";
+    live = makeReplay(state.race, strategyKey(state.strategy, state.weights)); advance(live, state.time);
+  });
+  $("play").onclick = () => { state.playing = !state.playing; if (state.time >= duration()) { state.time = 0; rebuild(); } syncPlay(); };
+  $("restart").onclick = () => { state.time = 0; rebuild(); state.playing = true; syncPlay(); };
+  $("scrub").oninput = e => { state.time = e.target.value / 1000 * duration(); };
+  $("logImportant").onchange = () => { live.log = []; };
+  function syncPlay() { $("play").innerHTML = state.playing ? "&#10074;&#10074; Pause" : "&#9654; Play"; syncVideos(); }
+  document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+    document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+    state.tab = b.dataset.tab;
+    ["live", "compare", "results", "how"].forEach(t => $("tab-" + t).hidden = t !== state.tab);
+    $("controls").hidden = state.tab === "results" || state.tab === "how";
+    $("strategyCtl").hidden = state.tab === "compare";
+    $("weightsCtl").hidden = !(state.tab === "compare" || state.strategy === "Adaptive");
+    if (state.tab === "results") computeScaling();
+  });
+  document.addEventListener("keydown", e => { if (e.code === "Space" && e.target.tagName !== "SELECT") { e.preventDefault(); $("play").click(); } });
+
+  // ---------------------------------------------------------------- loop
+  rebuild(); buildCompare(); buildResults(); buildHow(); updateModeNote();
+  let sideTimer = 0;
+  function frame(ts) {
+    const dt = state.last ? Math.min(250, ts - state.last) : 0; state.last = ts;
+    const dur = duration();
+    if (state.playing) { state.time += dt * state.speed; if (state.time >= dur) { state.time = dur; state.playing = false; syncPlay(); } }
+    if (state.tab === "live") { advance(live, state.time); drawScene($("stage"), live, 560, false); }
+    if (state.tab === "compare") { compares.forEach(c => advance(c, state.time)); updateCompare(); }
+    else compares.forEach(c => advance(c, state.time));
+    sideTimer += dt;
+    if (state.tab === "live" && (sideTimer > 120 || !state.playing)) { sideTimer = 0; updateSide(); }
+    $("scrub").value = Math.round(state.time / dur * 1000);
+    $("clock").textContent = (state.time / 1000).toFixed(1) + " s / " + (dur / 1000).toFixed(1) + " s";
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
