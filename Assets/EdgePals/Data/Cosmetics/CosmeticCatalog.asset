@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21a70a44a4d567d418769fca5f64ba48, type: 3}
+  m_Name: CosmeticCatalog
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Cosmetics.CosmeticCatalog
+  items:
+  - {fileID: 11400000, guid: 9647d0d4017a29f4d942607ea2e30875, type: 2}
+  - {fileID: 11400000, guid: 04ef1145e1e7dc041a1720a7531ad0dd, type: 2}
+  - {fileID: 11400000, guid: bae9c8da0673b0e46a3d0a2c1c608587, type: 2}
+  - {fileID: 11400000, guid: f4a113dfb5a09fd45b1e1db9417eaa6a, type: 2}
+  - {fileID: 11400000, guid: 5ed7ede73e22d044eab4231aaa3305e0, type: 2}
+  - {fileID: 11400000, guid: 2277f61d426131d4f8f7427cf83eafa0, type: 2}
+  - {fileID: 11400000, guid: 792bd4f619317b64c840819bf64f4102, type: 2}
+  - {fileID: 11400000, guid: b6b74e774f7211a4b9f4461dc657f21d, type: 2}
+  - {fileID: 11400000, guid: 3ca40cf509123c14292ee27b2a55edd8, type: 2}
+  - {fileID: 11400000, guid: 2e41e43d16b44d547906827d12a2d735, type: 2}
+  - {fileID: 11400000, guid: e2ffcf086b593734eb33bd8e5f0ac488, type: 2}
+  - {fileID: 11400000, guid: 3f8ef3411e6d2db4b97ea7d743667968, type: 2}
+  - {fileID: 11400000, guid: 7742a4669c1db5b4c9ff1519e2e2aee2, type: 2}
+  - {fileID: 11400000, guid: 550fd71cb9e9acb439a4de5e4f8885e9, type: 2}
+  - {fileID: 11400000, guid: 601f70cc20bdc2b45874267029df538e, type: 2}
+  - {fileID: 11400000, guid: c6012baf8e205b7409eea49c33b689c9, type: 2}
+  - {fileID: 11400000, guid: f4e9c6d7fbd6f854a901e6d361dfe1a9, type: 2}
+  - {fileID: 11400000, guid: 51d5f25e7d10ebd47bc828b2d4ef37a4, type: 2}
+  - {fileID: 11400000, guid: da33259c261119e49b6dfd54953ff732, type: 2}
+  - {fileID: 11400000, guid: c1a6fab65e3fbdd4f9fec0a82fc64d95, type: 2}
+  - {fileID: 11400000, guid: 6dd25fe02b1e82e459c2b2463cad54eb, type: 2}
+  - {fileID: 11400000, guid: 5aa475ac800198547b44a4b85f61f254, type: 2}
+  - {fileID: 11400000, guid: d356169622901944e8f2916c174e2766, type: 2}
+  - {fileID: 11400000, guid: fdfe7bd08167ede4dac4b90768623f02, type: 2}
+  - {fileID: 11400000, guid: 16796a95609f6b44fb610c98caeffeb7, type: 2}
+  - {fileID: 11400000, guid: 84f62ee1be486f34b8aa56dab6580c74, type: 2}
+  - {fileID: 11400000, guid: cb2c59a8909a2d2458b3f21370b641cd, type: 2}
+  - {fileID: 11400000, guid: d0036eaf6b47a2a4eb1142c4b02bed0b, type: 2}
+  trailMaterial: {fileID: 2100000, guid: 706c1c00fa39eb049a356e6b891a1c25, type: 2}

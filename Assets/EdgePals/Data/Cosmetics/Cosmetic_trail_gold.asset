@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fdb35a60bc7bf74085afa9b05eae118, type: 3}
+  m_Name: Cosmetic_trail_gold
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Cosmetics.CosmeticItemDefinition
+  itemId: trail_gold
+  nameKey: cosmetic.trail_gold
+  slot: 4
+  icon: {fileID: 8828247926136002982, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  price: 80
+  unlockStars: 0
+  prefab: {fileID: 0}
+  colorA: {r: 1, g: 0.85, b: 0.3, a: 1}
+  colorB: {r: 1, g: 1, b: 0.8, a: 1}
+  rainbow: 0
+  dance: 0

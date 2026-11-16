@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fdb35a60bc7bf74085afa9b05eae118, type: 3}
+  m_Name: Cosmetic_neck_bandana
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Cosmetics.CosmeticItemDefinition
+  itemId: neck_bandana
+  nameKey: cosmetic.neck_bandana
+  slot: 2
+  icon: {fileID: 8411183160053113298, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  price: 70
+  unlockStars: 0
+  prefab: {fileID: 487795441831305204, guid: 31c320fc2f8111c439b5c62d2adcdd33, type: 3}
+  colorA: {r: 0.45, g: 0.82, b: 0.62, a: 1}
+  colorB: {r: 1, g: 1, b: 1, a: 1}
+  rainbow: 0
+  dance: 0
