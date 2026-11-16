@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 116fae42c9924d9488d814d71f43d01e, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Audio.AudioLibrary
+  menuMusic: {fileID: 8300000, guid: 1e62359b5e69c2e48aad7a7e82459657, type: 3}
+  resultsMusic: {fileID: 8300000, guid: a6f4d1dbf1b6c1f4aab29b2b01385c59, type: 3}
+  defaultRaceMusic: {fileID: 8300000, guid: 47b826f6e6f32ee4184d7ee5e234471a, type: 3}
+  worldMusic:
+  - worldId: meadow
+    clip: {fileID: 8300000, guid: 47b826f6e6f32ee4184d7ee5e234471a, type: 3}
+  - worldId: river
+    clip: {fileID: 8300000, guid: 95df90f82d69c65469c30a7552fc5198, type: 3}
+  - worldId: snow
+    clip: {fileID: 8300000, guid: 22c2461d705bf6c49a823ed0df36a2ad, type: 3}
+  - worldId: desert
+    clip: {fileID: 8300000, guid: edef1d3916e3b1c4eb9010d55caec8df, type: 3}
+  - worldId: volcano
+    clip: {fileID: 8300000, guid: 2db0092b41c39bb429a28e6463ce7a63, type: 3}
+  finishJingle: {fileID: 8300000, guid: 01d3a6a69c93cca44b53822cabdd15e0, type: 3}
+  victoryJingle: {fileID: 8300000, guid: 8fa65967fcc56ce459dd4f61ae20a8d9, type: 3}
+  cupJingle: {fileID: 8300000, guid: 81ad5be76a170364ab17ab625daab1bc, type: 3}
+  unlockJingle: {fileID: 8300000, guid: 8551cfa71f4647942a5bbf7ad718ba3e, type: 3}
+  coin: {fileID: 11400000, guid: 57c5ba6fda5fc11479cb8f1649e89b1f, type: 2}
+  star: {fileID: 11400000, guid: 65ebd7e877b0a6e4194644ca9c70c807, type: 2}
+  jump: {fileID: 11400000, guid: 3ed89af1603814943905726208e5d3ec, type: 2}
+  land: {fileID: 11400000, guid: 006e8238cb6baf7489668f7ccac27435, type: 2}
+  slide: {fileID: 11400000, guid: 1be9b450d078c7a4b9ba258dcf12733d, type: 2}
+  laneSwish: {fileID: 11400000, guid: 6b4ea89e8a332e84a865eae4211b5c84, type: 2}
+  stumble: {fileID: 11400000, guid: 9127a2c844c25ad4f98e0992003f14a3, type: 2}
+  powerUpPickups:
+  - {fileID: 11400000, guid: 53118fa0f27cc274692166060ecb3c1b, type: 2}
+  - {fileID: 11400000, guid: 400aa4c25c00858478c013678c520485, type: 2}
+  - {fileID: 11400000, guid: 708c0b6f477e028469ea70e17c4dcd43, type: 2}
+  - {fileID: 11400000, guid: 8917ae2362b0cec4a9392343f4347528, type: 2}
+  - {fileID: 11400000, guid: df33217bde226e442873f0512e4215c7, type: 2}
+  powerUpEnd: {fileID: 11400000, guid: f1e16bcb4aa2d0e42bc09f1482e205e5, type: 2}
+  shieldPop: {fileID: 11400000, guid: c9bd65cc2b8e30e4badb62093611b337, type: 2}
+  signatures:
+  - {fileID: 11400000, guid: 26a12a5e4e94a854c981cdcb64f8c0d9, type: 2}
+  - {fileID: 11400000, guid: af2ecb19326101b4f9ee08c11975f33b, type: 2}
+  - {fileID: 11400000, guid: 037ed0c31833c354eb88aff3d1084d07, type: 2}
+  - {fileID: 11400000, guid: 105ac3fc992857143b89e8762e757014, type: 2}
+  countdownBeep: {fileID: 11400000, guid: 27a6d3796bc201e4699ae5519fe7dbaf, type: 2}
+  go: {fileID: 11400000, guid: 33c97021383c3d345b22b250ca992e7f, type: 2}
+  overtake: {fileID: 11400000, guid: 1d773f35bdf3b3d46b27a82c7c5663e3, type: 2}
+  treasure: {fileID: 11400000, guid: 03898d623877fff4d83cdc0cc785c5de, type: 2}
+  uiTap: {fileID: 11400000, guid: 7c8521371ff3ced4db57d6276313426b, type: 2}
+  uiBack: {fileID: 11400000, guid: 6411fa4b4799efa41be69b4524cd755c, type: 2}
+  uiBuy: {fileID: 11400000, guid: 8de877be6fe86b046abaf3dd27313d32, type: 2}
+  uiEquip: {fileID: 11400000, guid: 49c7305047f82ed43bf72008e7ee60bd, type: 2}
+  uiError: {fileID: 11400000, guid: 63ae9988c0086a54d9c93cb9761f1aa1, type: 2}
+  stickerPlace: {fileID: 11400000, guid: 668128fa6aa8bf545b21df3c242f77ee, type: 2}
+  gift: {fileID: 11400000, guid: 5535a856fc94a694e91429657e662147, type: 2}
+  bark: {fileID: 11400000, guid: 5819d433d614fc24ea64bbcc7d664d25, type: 2}
+  meow: {fileID: 11400000, guid: 9ffd5ce80d150ed46ac256e9fc0d6b19, type: 2}
+  squeak: {fileID: 11400000, guid: a024e173d4d77114d81c5c4e7afa49f7, type: 2}

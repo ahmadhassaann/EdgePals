@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4aa3f19f9200ff849b0b971894a81538, type: 3}
+  m_Name: Sound_Slide
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Audio.SoundDefinition
+  clips:
+  - {fileID: 8300000, guid: 106ac52d49604e9429dd314e49175322, type: 3}
+  - {fileID: 8300000, guid: 5c2d4856eff16de4ea6bfa9c24d64cc5, type: 3}
+  volume: 0.45
+  pitchMin: 0.95
+  pitchMax: 1.05
+  priority: 110
+  maxPerWindow: 1
+  windowSeconds: 0.1
+  category: 0

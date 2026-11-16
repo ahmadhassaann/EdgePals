@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4aa3f19f9200ff849b0b971894a81538, type: 3}
+  m_Name: Sound_Stumble
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Audio.SoundDefinition
+  clips:
+  - {fileID: 8300000, guid: b520b614a01ce9c46adbe6129e2278da, type: 3}
+  - {fileID: 8300000, guid: 0e5c89cb95e26ef43ba51153aa48e7ed, type: 3}
+  volume: 0.6
+  pitchMin: 0.95
+  pitchMax: 1.05
+  priority: 170
+  maxPerWindow: 1
+  windowSeconds: 0.2
+  category: 0
