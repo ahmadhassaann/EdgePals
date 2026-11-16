@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c514329dc5101a54fadee0041f44cc47, type: 3}
+  m_Name: EdgeEnvironment_Default
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Edge.Simulation.EdgeEnvironmentProfile
+  nodes:
+  - {fileID: 11400000, guid: a0e5de4214ac42643b1a124ee0fb6318, type: 2}
+  - {fileID: 11400000, guid: b26d3f65283c48741bc9713d125cdb8d, type: 2}
+  - {fileID: 11400000, guid: b8a76bf630748674e85a2d1cfbf31e64, type: 2}
+  - {fileID: 11400000, guid: 9e4f8ece9d55768479c2090b4193d111, type: 2}
+  tickMs: 100
+  responseBytes: 64

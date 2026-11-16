@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec4d1ece380ae65468d4fb33aa737640, type: 3}
+  m_Name: EdgeNode_Edge1
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Edge.Simulation.EdgeNodeProfile
+  kind: 1
+  distanceLabel: Nearby (same city)
+  baseLatencyMs: 8
+  jitterMs: 3
+  bandwidthMbps: 50
+  bandwidthVariation: 0.2
+  computeSpeed: 1
+  capacity: 4
+  loadPenalty: 1
+  loadPattern: 1
+  loadBase: 0.45
+  loadAmplitude: 0.35
+  loadPeriodSeconds: 30
+  burstSeconds: 3
+  failureProbabilityPerSecond: 0.003
+  recoverySeconds: 3
+  batteryMilliJoulesPerMs: 0
+  localBandwidthMbps: 1000

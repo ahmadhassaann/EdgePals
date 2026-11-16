@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bd35766b0c5fd449bf5e40f763d6cc6, type: 3}
+  m_Name: Experiment_default
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Edge.Experiments.ExperimentDefinition
+  experimentName: default
+  seeds: 0100000002000000030000000400000005000000
+  strategies: 00000000010000000200000003000000
+  environment: {fileID: 11400000, guid: c0c2f7cf020ba0b49b684e9b13ac8366, type: 2}
+  tasks: {fileID: 11400000, guid: 63f1b7393f9049b4397218b91bc067cb, type: 2}
+  weights: {fileID: 11400000, guid: cec14b429a1ab444888a75f97d487d89, type: 2}
+  weightSweep:
+  - alpha: 0.8
+    beta: 0.1
+    gamma: 0.1
+  - alpha: 0.1
+    beta: 0.8
+    gamma: 0.1
+  - alpha: 0.1
+    beta: 0.1
+    gamma: 0.8
+  sweepFirstSeedOnly: 1
+  recordings:
+  - {fileID: 4900000, guid: 2d76800052dae1343ac756f49f7c8239, type: 3}
+  - {fileID: 4900000, guid: bca1ef63c8c18bd4cb319b4d2a8c9351, type: 3}
+  - {fileID: 4900000, guid: ca8f807902fa40e4384fefa70e5e40b0, type: 3}
