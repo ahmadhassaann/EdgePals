@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bf7c0a2f762e66418bed7aad431a083, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Data.GameConfig
+  firstSceneAfterBootstrap: 1
+  sessionCatalog: {fileID: 11400000, guid: 37166b6c5446afa4b90cf598edbae21e, type: 2}
+  petCatalog: {fileID: 11400000, guid: e30ace46b94e8a541a8dabc24a750b7b, type: 2}
+  cosmeticCatalog: {fileID: 11400000, guid: 9b7f2eae042c6544c903b6c9f3276764, type: 2}
+  localization: {fileID: 11400000, guid: 639f1a0edda73a54398d782ee27173ee, type: 2}
+  loadingOverlay: {fileID: 7604006942985251074, guid: b64700b4cc131454caecd8dbf655cbc2, type: 3}
+  targetFrameRate: 60
+  menuFrameRate: 60
+  lowTierFrameRate: 30
+  shaderWarmup: {fileID: 20000000, guid: 80773e618ec244e4d979732c9f6b6cda, type: 2}
+  disableVSync: 1
+  keepScreenAwake: 1
+  onlineInReleaseBuilds: 0
+  saveFileName: edgepals_save.json
