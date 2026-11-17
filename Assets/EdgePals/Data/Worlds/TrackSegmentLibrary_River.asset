@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b84cbeaac377c3943ae0d94b1ba1b5c1, type: 3}
+  m_Name: TrackSegmentLibrary_River
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Data.TrackSegmentLibrary
+  segments:
+  - prefab: {fileID: 6529119543947947611, guid: 9883bc6b7165d2d4a826a35f042cc752, type: 3}
+    difficulty: 0
+  - prefab: {fileID: 5207924595423257608, guid: 3f8ccc0ebce7afc459bc8af99fd3caad, type: 3}
+    difficulty: 0
+  - prefab: {fileID: 4424377701657956862, guid: 66da57e66c2bd664d9355a6b75a5a9e1, type: 3}
+    difficulty: 1
+  - prefab: {fileID: 4446789073955394351, guid: 66de4c2b7a31d8a4484438c15112c76a, type: 3}
+    difficulty: 1
+  - prefab: {fileID: 2019070480473763736, guid: 918b56fc7f208b041901dba5503ad181, type: 3}
+    difficulty: 1
+  - prefab: {fileID: 2689857973465308147, guid: f9dd3e98c51b6a945a8c59690a67fa3d, type: 3}
+    difficulty: 2
+  - prefab: {fileID: 5837411455146694593, guid: 50a5b3ab93021a74dafa6bbddbdecea4, type: 3}
+    difficulty: 2
+  - prefab: {fileID: 3264363250348886200, guid: dac312db340d61642a18e51f3952b077, type: 3}
+    difficulty: 2
+  - prefab: {fileID: 371305398958680187, guid: 17dfac5342e224c4b9a34edef23aa138, type: 3}
+    difficulty: 3
+  - prefab: {fileID: 4495078796405115272, guid: 178476c898933eb43a2b0056266a270c, type: 3}
+    difficulty: 3
+  - prefab: {fileID: 5391861755564936077, guid: ff64a280bca17b54aa2325183586988a, type: 3}
+    difficulty: 3

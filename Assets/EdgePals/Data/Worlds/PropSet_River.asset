@@ -1,0 +1,670 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 370e79f4ec1a3a648b209bf2c56d9dce, type: 3}
+  m_Name: PropSet_River
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Visuals.PropSet
+  entries:
+  - prefab: {fileID: 4186500460583106602, guid: 9a89dbb846516774c8053a9f0b60013f, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8625592189491201191, guid: 66090ebdc62466a44b99aa89bc3fd318, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5873248676316152775, guid: 4b52fb156d3ca914b901733f5d9c6c52, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5944122663657604257, guid: 6cb5b77dd97d13849b272382e095251d, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 3840211743672902480, guid: ab41d9d83610e864f9b2cf918713de0a, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 7567472158786423264, guid: d9a7dcfb1f803424abc701c1c89a38ba, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 4409904267940103180, guid: 0d1c54be3698231439b0398e8c632dbf, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5103379824402950721, guid: 4b4cdebe6a8562a4ea366d37790b3175, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 1474598768883769847, guid: a4a631d8ad09fbb46ad00828e9cbb052, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 3346242590877199182, guid: 78fdfe42a6288b142a2204c10b9d0b24, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 4121891006911767952, guid: 230870d028eeb094690fd7774ee64704, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8772091624450550013, guid: 81196214c4b688e45a7bb6e2bbf8d057, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 6790242322970091243, guid: 006ce33919eca49478bf47902ae3e2e9, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 311418184200502829, guid: 7c0a359dad940304a9660b878977eb6e, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 5745453110627187113, guid: c7d43fcc1251c6c4e90b51d6fd46707a, type: 3}
+    weight: 0.25
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 9092198189483143546, guid: e41dbe120a4fe344f87dec327bb9e3bb, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 7
+    clearance: 0.3
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5745333716034229394, guid: 8cc6e32dee456fd4bafd294d003d524f, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 7
+    clearance: 0.3
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 7127087291796675752, guid: 953dec6adffa0254686e768012756724, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8506442634989374034, guid: 9644d7b1a1d9bd64d88618a19dafc097, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8769362446102427268, guid: f397dcf064c947d43bdc12cdb3a94c5b, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 7586201318166235841, guid: ce6130ee6d6516e45b91abbbc26dc5bf, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 4348841643284978919, guid: 13eb796a4d7e0ee4a8d787b0c03bb644, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 3885505636563733724, guid: 42a4b83844124dd42b8438cc8838c981, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8304809171615693868, guid: 3ce8246b05849ef4c83e908600a7bc14, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5277735337566872568, guid: 272967f2bbdacbf4b9f99274041e74ca, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 4568476260621908288, guid: cf80227721e9b8b4bad1cb61b02a6cfc, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5639541426212352554, guid: 1675824e85360f14fa5cf0e7c7c389d8, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 1806587820045224271, guid: 612243191f57df2418a8b30a14bbd19d, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 6390579095663128395, guid: 14d21389312dc9f4ba8017aa436459ed, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 142761705548748909, guid: 75bc83ff598714c4e8eb179e6e422ad6, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8839617189764681379, guid: 3995561770d0be043b67ad28e2ce32ae, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 9041617593941560643, guid: 27b2fb02e835df84881110588b8d7e17, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 7
+    clearance: 0.3
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5701546779677912652, guid: fa00ca30ae11b0145913c5c4626cce64, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 7
+    clearance: 0.3
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 7155161348193764605, guid: 5b7ef44bfab2d044090b4519b645fb85, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 7
+    clearance: 0.3
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 563777556416599876, guid: 46dcd72ac0265fb4282dae2edd3916d6, type: 3}
+    weight: 0.35
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 5868772749162183304, guid: 7fa42a0ba94d42546ba2e0502e09fb45, type: 3}
+    weight: 0.35
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 2720224108299984585, guid: 62e2e9776913cf047aeff69c01745adf, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 5846584500351346294, guid: c9ada753e956eb2458baa533506c2949, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 7218588022308579269, guid: 1ce45f28c997bbd4e87ba76b08f525e1, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 9151046016898588297, guid: 3f042777d07543d41b2ce25fdb89c365, type: 3}
+    weight: 0.25
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 1984629605988022606, guid: 353305f6c9225fb4d9de918d32265bad, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 5548230381764866867, guid: 37da6d8c8f642ba42ab5fca8f0a685c4, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 125646050798703369, guid: 838028d85754ca94286117e4c28c22ab, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5128026546553595238, guid: 892b47593ef33d84ba8c4a0ea0dc5613, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 1
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 1545014688355336357, guid: 9a4a022ff87d0f6428b3e471750dd7d4, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 6930474498167219343, guid: fe24781d088f4f94dbdcc4e532f3e5a1, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 6
+    clearance: 0.35
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 2816157317626835748, guid: 699a3cb52706b084180b2e63690fd43a, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 3657842879804625415, guid: 8b7f114ce5320e44b90277b0aff28d14, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 1
+    minDistance: 0.8
+    maxDistance: 6
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 9002680059700653736, guid: 366a9faa6efac9140bf5572ece574820, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 1
+    minDistance: 0.4
+    maxDistance: 7
+    clearance: 0.3
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 441260214449555941, guid: aa10549767a08164a9e07f42145e825f, type: 3}
+    weight: 0.4
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 653931132389226575, guid: 5d1f39318ecb8694d999bc657e3e00af, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 746430285397205469, guid: 2b027730521606f418af568edd58f1ff, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 2427339202717507275, guid: 1531dd9d37bf4754a974dad300febcca, type: 3}
+    weight: 1
+    placement: 1
+    side: 1
+    minDistance: 0.4
+    maxDistance: 1.6
+    clearance: 0.8
+    scaleRange: {x: 1, y: 1}
+    randomYaw: 0
+    isFoliage: 0
+  - prefab: {fileID: 5878975481354932541, guid: 0f1cbb01c3326fe4496fed18c12802fa, type: 3}
+    weight: 1
+    placement: 1
+    side: 1
+    minDistance: 0.5
+    maxDistance: 2.2
+    clearance: 0.8
+    scaleRange: {x: 1, y: 1}
+    randomYaw: 0
+    isFoliage: 0
+  - prefab: {fileID: 4169828913801428447, guid: 6311daaabe0fd9744a651d3fb5e78267, type: 3}
+    weight: 1.6
+    placement: 0
+    side: 2
+    minDistance: 2.8999999
+    maxDistance: 15.7
+    clearance: 0.9
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 5447369789409826070, guid: 807baff2fa4338b43a20502443e08e5b, type: 3}
+    weight: 1.4
+    placement: 0
+    side: 2
+    minDistance: 2.6999998
+    maxDistance: 15.7
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8393033819736983956, guid: 492a33f220d72f74180f4d07c04a66ca, type: 3}
+    weight: 0.9
+    placement: 0
+    side: 2
+    minDistance: 4.2
+    maxDistance: 14.7
+    clearance: 0.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 1965729327489835250, guid: e5e26ba5dc0cb9346b89e1edd10f3671, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 2
+    minDistance: 3.1999998
+    maxDistance: 10.7
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 8494335326997794518, guid: d29ecc8e513ce9948962bfd613a6309c, type: 3}
+    weight: 1.4
+    placement: 0
+    side: 2
+    minDistance: 0.79999983
+    maxDistance: 1.9999998
+    clearance: 0.5
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 1
+  - prefab: {fileID: 82662431295637855, guid: 69f687142d81348419f55152fef060cf, type: 3}
+    weight: 0.35
+    placement: 0
+    side: 2
+    minDistance: 5.7
+    maxDistance: 17.7
+    clearance: 1
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 4456287169888964246, guid: ed4d178344066994faf5ac6775847500, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 2
+    minDistance: 5.7
+    maxDistance: 17.7
+    clearance: 1
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 1527647455542791752, guid: 428ac6922691ed644b4739784325538e, type: 3}
+    weight: 0.2
+    placement: 0
+    side: 2
+    minDistance: 4.7
+    maxDistance: 11.7
+    clearance: 1.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 1085169615332615153, guid: b493cc20125e5d24cbb3e992cfaaa912, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 2
+    maxDistance: 10
+    clearance: 1
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 549695627731385663, guid: 702ccdf68990cb54dbaad05af1ccc766, type: 3}
+    weight: 0.3
+    placement: 0
+    side: 1
+    minDistance: 1.2
+    maxDistance: 8
+    clearance: 1
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 2437984401114204679, guid: 98687ca2b0078d848aef0d5abbd8bfab, type: 3}
+    weight: 1
+    placement: 1
+    side: 2
+    minDistance: 0.79999983
+    maxDistance: 0.79999983
+    clearance: 2.5
+    scaleRange: {x: 1, y: 1}
+    randomYaw: 0
+    isFoliage: 0
+  bakedPerSide: 8
+  runtimePerSegment: 1
+  placementAttempts: 8
+  keepGeneratedBlossomTrees: 0
+  groundProfile: 1

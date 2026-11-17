@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f9e5ac9c111e3640a60e276e303a31c, type: 3}
+  m_Name: Gateway_ToSnow
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Worlds.GatewayDefinition
+  gatewayId: icetunnel_to_snow
+  segmentPrefab: {fileID: 6236235943193919541, guid: 4fad39633dc9d164aab3613acc2a89f8, type: 3}
+  fromWorld: {fileID: 0}
+  toWorld: {fileID: 11400000, guid: a20250c161381dc4e93e738ce07bcf2f, type: 2}

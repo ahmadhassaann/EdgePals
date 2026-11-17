@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f9e5ac9c111e3640a60e276e303a31c, type: 3}
+  m_Name: Gateway_ToVolcano
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Worlds.GatewayDefinition
+  gatewayId: crystalcave_to_volcano
+  segmentPrefab: {fileID: 612673870107884542, guid: 7891f229b74fbfd40839367eae496d74, type: 3}
+  fromWorld: {fileID: 0}
+  toWorld: {fileID: 11400000, guid: dee5edea490c8514cb3932e65c0792d2, type: 2}

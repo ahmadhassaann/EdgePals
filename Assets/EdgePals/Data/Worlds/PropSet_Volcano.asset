@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 370e79f4ec1a3a648b209bf2c56d9dce, type: 3}
+  m_Name: PropSet_Volcano
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Visuals.PropSet
+  entries:
+  - prefab: {fileID: 2456793845745651356, guid: ff58052cf54ce0d41a72bf5bee65398d, type: 3}
+    weight: 1
+    placement: 0
+    side: 0
+    minDistance: 9.5
+    maxDistance: 21
+    clearance: 1.2
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 3910731833735361664, guid: d955e7daf8ef42a4d82830fe5843cf7e, type: 3}
+    weight: 0.5
+    placement: 0
+    side: 0
+    minDistance: 11
+    maxDistance: 23
+    clearance: 1.4
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 569850235690579518, guid: 88131397befa48b458535b796cc24d5e, type: 3}
+    weight: 0.8
+    placement: 0
+    side: 0
+    minDistance: 0.3
+    maxDistance: 0.9
+    clearance: 0.5
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 569850235690579518, guid: 88131397befa48b458535b796cc24d5e, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 0
+    minDistance: 9.5
+    maxDistance: 17
+    clearance: 0.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 7977110905202875675, guid: 197f72997549d2d4aa661ac03b6d2b4c, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 0
+    minDistance: 3
+    maxDistance: 7.5
+    clearance: 1
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 4365097218717390597, guid: 44df5bfe5929f9142a353a4ade23b0cb, type: 3}
+    weight: 1
+    placement: 1
+    side: 0
+    minDistance: 11
+    maxDistance: 14
+    clearance: 2.5
+    scaleRange: {x: 1, y: 1}
+    randomYaw: 0
+    isFoliage: 0
+  bakedPerSide: 7
+  runtimePerSegment: 1
+  placementAttempts: 8
+  keepGeneratedBlossomTrees: 0
+  groundProfile: 2

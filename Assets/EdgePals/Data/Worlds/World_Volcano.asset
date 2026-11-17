@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42ec98f22670c50439d29859e4a61601, type: 3}
+  m_Name: World_Volcano
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Worlds.WorldTheme
+  worldId: volcano
+  nameKey: world.volcano.name
+  displayName: Glow Volcano
+  icon: {fileID: -597999854047722974, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  palette: {fileID: 11400000, guid: dbef89cededb26742b5b987794bb151b, type: 2}
+  propSet: {fileID: 11400000, guid: c76ec698a75da174aabe6ebd98d3c678, type: 2}
+  segmentLibrary: {fileID: 11400000, guid: 224ecba816d055a41bd4f59cbc8df7be, type: 2}
+  obstacleSkins:
+  - kind: 0
+    prefab: {fileID: 5758533505333656077, guid: 70627f9dd23930e4da2b8c5bad5f67c4, type: 3}
+  - kind: 1
+    prefab: {fileID: 7325497065184831516, guid: 2d0cf4cd19f6cd744b2528e7b6c782c5, type: 3}
+  - kind: 2
+    prefab: {fileID: 7056729829304571196, guid: ae9f540ed46313b42ad0af545da53386, type: 3}
+  - kind: 3
+    prefab: {fileID: 5268791265741253854, guid: f1d0fd5c203cbd6498cfc7582e91af57, type: 3}
+  collectibleSkins: []
+  backdropPrefab: {fileID: 1478819051307384794, guid: 4c4e2dbc911056044aad2f365bafd6ef, type: 3}
+  weatherPrefab: {fileID: 8047215445406902926, guid: 572b680475c28e345b8420b2c3d0ab50, type: 3}
+  signaturePrefab: {fileID: 0}
+  signatureLegPosition: 0.5
+  entryGateways:
+  - {fileID: 11400000, guid: b53296d9e65183542b96a005c4b01bfd, type: 2}
+  musicStemId: music_volcano
+  ambientSfxId: amb_volcano_bubbles

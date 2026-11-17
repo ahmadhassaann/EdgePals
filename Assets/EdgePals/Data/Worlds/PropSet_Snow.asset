@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 370e79f4ec1a3a648b209bf2c56d9dce, type: 3}
+  m_Name: PropSet_Snow
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Visuals.PropSet
+  entries:
+  - prefab: {fileID: 541542135830552315, guid: d730504d0edbd404282c99795233e0f9, type: 3}
+    weight: 1.2
+    placement: 0
+    side: 0
+    minDistance: 3
+    maxDistance: 14
+    clearance: 1.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 3065418833330366599, guid: 9307512986d759c4480c3970001c174a, type: 3}
+    weight: 1
+    placement: 0
+    side: 0
+    minDistance: 1.5
+    maxDistance: 10
+    clearance: 1.1
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 4628570510332226716, guid: 825ecb0f895b6c647b6db17309a143b6, type: 3}
+    weight: 0.35
+    placement: 0
+    side: 0
+    minDistance: 1.2
+    maxDistance: 5
+    clearance: 1
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 0
+    isFoliage: 0
+  - prefab: {fileID: 754799403021429023, guid: 82eee9f37ed2e134b9b1680ea37a05c7, type: 3}
+    weight: 0.5
+    placement: 0
+    side: 0
+    minDistance: 1
+    maxDistance: 9
+    clearance: 0.8
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 2338954051769801349, guid: ff52179860f70534bb8a868788a8b4b5, type: 3}
+    weight: 0.7
+    placement: 0
+    side: 0
+    minDistance: 0.6
+    maxDistance: 6
+    clearance: 0.7
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 84932467402655057, guid: 7c9d506ff461c9c44b9f4968e3b399a7, type: 3}
+    weight: 0.6
+    placement: 0
+    side: 0
+    minDistance: 0.8
+    maxDistance: 7
+    clearance: 0.6
+    scaleRange: {x: 0.85, y: 1.2}
+    randomYaw: 1
+    isFoliage: 0
+  - prefab: {fileID: 654878463255241990, guid: f749d0626def04a44a3aad6450fba804, type: 3}
+    weight: 1
+    placement: 1
+    side: 0
+    minDistance: 6
+    maxDistance: 9
+    clearance: 3.5
+    scaleRange: {x: 1, y: 1}
+    randomYaw: 0
+    isFoliage: 0
+  bakedPerSide: 6
+  runtimePerSegment: 1
+  placementAttempts: 8
+  keepGeneratedBlossomTrees: 0
+  groundProfile: 0

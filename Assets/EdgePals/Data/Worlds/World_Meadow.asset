@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42ec98f22670c50439d29859e4a61601, type: 3}
+  m_Name: World_Meadow
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Worlds.WorldTheme
+  worldId: meadow
+  nameKey: world.meadow.name
+  displayName: Sunny Meadow
+  icon: {fileID: 5690863968815678430, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  palette: {fileID: 11400000, guid: c78c8082b12a6264693a7dc602f7eaf1, type: 2}
+  propSet: {fileID: 11400000, guid: c2e3ff8e4b5070c4c9068bab7080cd9e, type: 2}
+  segmentLibrary: {fileID: 11400000, guid: 1fe5494c116c6fa4c9b1ce97ec91f883, type: 2}
+  obstacleSkins: []
+  collectibleSkins: []
+  backdropPrefab: {fileID: 6543751057817711680, guid: d811e4479a0429148800d73c6f385584, type: 3}
+  weatherPrefab: {fileID: 1660420747526674284, guid: 61e8dc013e212f74392eb5294a737cd7, type: 3}
+  signaturePrefab: {fileID: 0}
+  signatureLegPosition: 0.5
+  entryGateways:
+  - {fileID: 11400000, guid: 611ad8565eb849f4d88c4b8d1accf3dd, type: 2}
+  musicStemId: music_meadow
+  ambientSfxId: amb_meadow_birds
