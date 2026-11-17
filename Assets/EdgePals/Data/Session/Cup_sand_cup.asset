@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fa3d8bc531c4074f8dcf2a99d70bf5f, type: 3}
+  m_Name: Cup_sand_cup
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Session.CupDefinition
+  cupId: sand_cup
+  nameKey: cup.sand_cup.name
+  displayName: Sand Cup
+  icon: {fileID: 0}
+  rounds:
+  - {fileID: 11400000, guid: 69294d21611c6364da7f3d8389073d73, type: 2}
+  - {fileID: 11400000, guid: 693e830472be16741ac947856007fdda, type: 2}
+  - {fileID: 11400000, guid: 52bf72388daba9440a9dd61d703eaaa7, type: 2}
+  pointsTable: 0a000000070000000500000003000000
+  allStarsBonus: 1
+  requiresCupId: frost_cup
+  trophyPlaces: 010000000200000003000000

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fa3d8bc531c4074f8dcf2a99d70bf5f, type: 3}
+  m_Name: Cup_splash_cup
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Session.CupDefinition
+  cupId: splash_cup
+  nameKey: cup.splash_cup.name
+  displayName: Splash Cup
+  icon: {fileID: 0}
+  rounds:
+  - {fileID: 11400000, guid: 23677d0fd24c38c4291490fb9abda662, type: 2}
+  - {fileID: 11400000, guid: 2aee08b39bd35b64d8bbfb16c0fd791e, type: 2}
+  - {fileID: 11400000, guid: fcca11f6e2bea1e4dbd9cfcdf75317e1, type: 2}
+  pointsTable: 0a000000070000000500000003000000
+  allStarsBonus: 1
+  requiresCupId: sunny_cup
+  trophyPlaces: 010000000200000003000000

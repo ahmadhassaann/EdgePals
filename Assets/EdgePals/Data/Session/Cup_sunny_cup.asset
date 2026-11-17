@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fa3d8bc531c4074f8dcf2a99d70bf5f, type: 3}
+  m_Name: Cup_sunny_cup
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Session.CupDefinition
+  cupId: sunny_cup
+  nameKey: cup.sunny_cup.name
+  displayName: Sunny Cup
+  icon: {fileID: 0}
+  rounds:
+  - {fileID: 11400000, guid: d2ece39323cc6364f9b56fa96b92d258, type: 2}
+  - {fileID: 11400000, guid: 373c6b5653459db40bd1eeeaaee4e942, type: 2}
+  - {fileID: 11400000, guid: 8c58f1a334811484ab963f6754d20bd7, type: 2}
+  pointsTable: 0a000000070000000500000003000000
+  allStarsBonus: 1
+  requiresCupId: 
+  trophyPlaces: 010000000200000003000000
