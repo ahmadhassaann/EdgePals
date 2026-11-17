@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c423bf4cfe5c0ad4eafd48b8456fc20d, type: 3}
+  m_Name: Pet_Clover
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Data.PetDefinition
+  petId: clover
+  nameKey: pet.clover.name
+  displayName: Clover
+  species: 2
+  playerPrefab: {fileID: 5067586701091501594, guid: c436126a5f7a7764c90dea9a8734c134, type: 3}
+  rivalPrefab: {fileID: 4070845813741300458, guid: 36a90abc6da37b3438f2b4d7ad7c8d76, type: 3}
+  displayPrefab: {fileID: 7874477891878670045, guid: b36caf9a851721f45a62eb8b38cdef2d, type: 3}
+  icon: {fileID: 4242660025116121165, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  primaryColor: {r: 0.99, g: 0.93, b: 0.82, a: 1}
+  secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+  accentColor: {r: 1, g: 0.72, b: 0.8, a: 1}
+  stats:
+    speedMultiplier: 1
+    acceleration: 1
+    laneChangeDuration: 1
+    slideDuration: 0.95
+    stumbleRecovery: 1
+    jumpHeight: 1.65
+    inputBuffer: 1.5
+    coinMagnetRadius: 0
+  signatureMoveId: super_hop
+  unlockRule: 2
+  unlockAmount: 10
+  signatureDescriptionKey: sig.super_hop.desc
+  dance: 2
+  idleSetId: default
+  voiceSetId: bunny

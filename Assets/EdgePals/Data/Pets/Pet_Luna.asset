@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c423bf4cfe5c0ad4eafd48b8456fc20d, type: 3}
+  m_Name: Pet_Luna
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Data.PetDefinition
+  petId: luna
+  nameKey: pet.luna.name
+  displayName: Luna
+  species: 1
+  playerPrefab: {fileID: 2082137692801591555, guid: 6d3a2961eed507149bd764a86139722a, type: 3}
+  rivalPrefab: {fileID: 4684795584567368322, guid: e7b48b5eecf50a746ad08697bfc4dca1, type: 3}
+  displayPrefab: {fileID: 3628487328574132461, guid: f806ca3dd6b91a449a1e8d2406deb977, type: 3}
+  icon: {fileID: 1863680116342960393, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  primaryColor: {r: 0.72, g: 0.68, b: 0.86, a: 1}
+  secondaryColor: {r: 0.96, g: 0.94, b: 1, a: 1}
+  accentColor: {r: 1, g: 0.72, b: 0.82, a: 1}
+  stats:
+    speedMultiplier: 0.998
+    acceleration: 1.1
+    laneChangeDuration: 0.86
+    slideDuration: 0.95
+    stumbleRecovery: 0.9
+    jumpHeight: 1.4
+    inputBuffer: 1
+    coinMagnetRadius: 0
+  signatureMoveId: cat_dash
+  unlockRule: 1
+  unlockAmount: 1
+  signatureDescriptionKey: sig.cat_dash.desc
+  dance: 1
+  idleSetId: default
+  voiceSetId: kitten
