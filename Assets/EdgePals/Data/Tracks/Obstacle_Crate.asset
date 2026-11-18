@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34d7ab21481427f43a2ced0a83f2ba15, type: 3}
+  m_Name: Obstacle_Crate
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Data.ObstacleDefinition
+  obstacleId: Crate
+  displayName: Wooden Crate
+  kind: 2
+  evasionAction: 3
+  lengthAlongTrack: 1.8
+  blockedLowHeight: 0
+  blockedHighHeight: 1.8
+  prefab: {fileID: 7056729829304571196, guid: 4694395703272154eacdc0acd6717e71, type: 3}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36647bafe47aac441a9c656c9806a6b0, type: 3}
+  m_Name: Track_PuppySchool
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Data.TrackDefinition
+  trackId: puppy_school
+  displayName: Puppy School
+  phases: []
+  legs:
+  - world: {fileID: 11400000, guid: af3c734649db9764ba6431dd9d41c00b, type: 2}
+    phases:
+    - phaseName: Puppy School
+      difficulty: 0
+      segmentCount: 4
+      checkpointAtStart: 1
+    - phaseName: Practice
+      difficulty: 1
+      segmentCount: 5
+      checkpointAtStart: 1
+  isEndless: 0
+  endlessWorldSeconds: 45
+  endlessRampPercent: 1
+  endlessRampEverySeconds: 20
+  endlessHorizonSeconds: 1200
+  leadInLength: 20
+  runOutLength: 25
+  randomSeed: 20261503

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a25aac762c68c9438b98d9c768eb463, type: 3}
+  m_Name: Collectible_Star
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Data.CollectibleDefinition
+  collectibleId: Star
+  kind: 1
+  coinValue: 0
+  starValue: 1
+  spinDegreesPerSecond: 75
+  bobAmplitude: 0.22
+  bobFrequency: 0.8
+  collectVfxPrefab: {fileID: 0}
+  collectSfx: {fileID: 0}
+  prefab: {fileID: 728909933343336412, guid: 1abf96709f575c249be15d256cede986, type: 3}
+  defaultHeight: 1.9
