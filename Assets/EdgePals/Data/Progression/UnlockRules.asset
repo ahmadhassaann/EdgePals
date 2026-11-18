@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2481048d14c45ca439310fbbb7a5641d, type: 3}
+  m_Name: UnlockRules
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Progression.UnlockRuleSet
+  rules:
+  - target: 0
+    targetId: biscuit
+    condition: 0
+    conditionId: 
+    amount: 0
+  - target: 0
+    targetId: luna
+    condition: 1
+    conditionId: sunny_cup
+    amount: 0
+  - target: 0
+    targetId: clover
+    condition: 2
+    conditionId: 
+    amount: 15
+  - target: 0
+    targetId: pepper
+    condition: 1
+    conditionId: splash_cup
+    amount: 0
+  - target: 1
+    targetId: sunny_cup
+    condition: 0
+    conditionId: 
+    amount: 0
+  - target: 1
+    targetId: splash_cup
+    condition: 1
+    conditionId: sunny_cup
+    amount: 0
+  - target: 1
+    targetId: frost_cup
+    condition: 1
+    conditionId: splash_cup
+    amount: 0
+  - target: 1
+    targetId: sand_cup
+    condition: 1
+    conditionId: frost_cup
+    amount: 0
+  - target: 1
+    targetId: fire_ice_cup
+    condition: 1
+    conditionId: sand_cup
+    amount: 0

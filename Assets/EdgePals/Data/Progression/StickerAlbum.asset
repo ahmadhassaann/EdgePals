@@ -1,0 +1,253 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71a2dd83546e27f43993a623f79ac715, type: 3}
+  m_Name: StickerAlbum
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Progression.StickerAlbum
+  pages:
+  - pageId: world.meadow
+    nameKey: album.page.meadow
+    icon: {fileID: 5690863968815678430, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+    tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    rewardCosmeticId: hat_flowers
+    stickers:
+    - stickerId: paw.track01_sunny_meadow.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.track01_sunny_meadow.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.track02_sunny_splash.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.track02_sunny_splash.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.meadow_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.meadow_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.meadow_river_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.meadow_river_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.grand_tour_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: paw.grand_tour_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.62, g: 0.9, b: 0.55, a: 1}
+    - stickerId: mission.meadow
+      source: 1
+      icon: {fileID: 5690863968815678430, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+  - pageId: world.river
+    nameKey: album.page.river
+    icon: {fileID: 7901902077875526428, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+    tint: {r: 0.55, g: 0.8, b: 1, a: 1}
+    rewardCosmeticId: trail_ocean
+    stickers:
+    - stickerId: paw.river_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.55, g: 0.8, b: 1, a: 1}
+    - stickerId: paw.river_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.55, g: 0.8, b: 1, a: 1}
+    - stickerId: paw.river_meadow_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.55, g: 0.8, b: 1, a: 1}
+    - stickerId: paw.river_meadow_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.55, g: 0.8, b: 1, a: 1}
+    - stickerId: paw.river_snow_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.55, g: 0.8, b: 1, a: 1}
+    - stickerId: paw.river_snow_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.55, g: 0.8, b: 1, a: 1}
+    - stickerId: mission.river
+      source: 1
+      icon: {fileID: 7901902077875526428, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+  - pageId: world.snow
+    nameKey: album.page.snow
+    icon: {fileID: 413038196404515082, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+    tint: {r: 0.85, g: 0.88, b: 1, a: 1}
+    rewardCosmeticId: hat_beanie
+    stickers:
+    - stickerId: paw.snow_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.85, g: 0.88, b: 1, a: 1}
+    - stickerId: paw.snow_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.85, g: 0.88, b: 1, a: 1}
+    - stickerId: paw.snow_meadow_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.85, g: 0.88, b: 1, a: 1}
+    - stickerId: paw.snow_meadow_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.85, g: 0.88, b: 1, a: 1}
+    - stickerId: paw.snow_desert_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.85, g: 0.88, b: 1, a: 1}
+    - stickerId: paw.snow_desert_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 0.85, g: 0.88, b: 1, a: 1}
+    - stickerId: mission.snow
+      source: 1
+      icon: {fileID: 413038196404515082, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+  - pageId: world.desert
+    nameKey: album.page.desert
+    icon: {fileID: 6812213899393582, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+    tint: {r: 1, g: 0.86, b: 0.5, a: 1}
+    rewardCosmeticId: glasses_star
+    stickers:
+    - stickerId: paw.desert_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.86, b: 0.5, a: 1}
+    - stickerId: paw.desert_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.86, b: 0.5, a: 1}
+    - stickerId: paw.desert_snow_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.86, b: 0.5, a: 1}
+    - stickerId: paw.desert_snow_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.86, b: 0.5, a: 1}
+    - stickerId: paw.desert_volcano_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.86, b: 0.5, a: 1}
+    - stickerId: paw.desert_volcano_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.86, b: 0.5, a: 1}
+    - stickerId: mission.desert
+      source: 1
+      icon: {fileID: 6812213899393582, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+  - pageId: world.volcano
+    nameKey: album.page.volcano
+    icon: {fileID: -597999854047722974, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+    tint: {r: 1, g: 0.6, b: 0.5, a: 1}
+    rewardCosmeticId: neck_bell
+    stickers:
+    - stickerId: paw.volcano_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.6, b: 0.5, a: 1}
+    - stickerId: paw.volcano_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.6, b: 0.5, a: 1}
+    - stickerId: paw.volcano_desert_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.6, b: 0.5, a: 1}
+    - stickerId: paw.volcano_desert_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.6, b: 0.5, a: 1}
+    - stickerId: paw.volcano_snow_01.0
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.6, b: 0.5, a: 1}
+    - stickerId: paw.volcano_snow_01.1
+      source: 0
+      icon: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.6, b: 0.5, a: 1}
+    - stickerId: mission.volcano
+      source: 1
+      icon: {fileID: -597999854047722974, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 1, b: 1, a: 1}
+  - pageId: trophies
+    nameKey: album.page.trophies
+    icon: {fileID: -3912191168958898145, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+    tint: {r: 1, g: 0.85, b: 0.4, a: 1}
+    rewardCosmeticId: hat_crown
+    stickers:
+    - stickerId: trophy.sunny_cup
+      source: 2
+      icon: {fileID: -3912191168958898145, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.85, b: 0.4, a: 1}
+    - stickerId: trophy.splash_cup
+      source: 2
+      icon: {fileID: -3912191168958898145, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.85, b: 0.4, a: 1}
+    - stickerId: trophy.frost_cup
+      source: 2
+      icon: {fileID: -3912191168958898145, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.85, b: 0.4, a: 1}
+    - stickerId: trophy.sand_cup
+      source: 2
+      icon: {fileID: -3912191168958898145, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.85, b: 0.4, a: 1}
+    - stickerId: trophy.fire_ice_cup
+      source: 2
+      icon: {fileID: -3912191168958898145, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+      tint: {r: 1, g: 0.85, b: 0.4, a: 1}
+  - pageId: treasures
+    nameKey: album.page.treasures
+    icon: {fileID: 8275821790882011261, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+    tint: {r: 0.85, g: 0.78, b: 1, a: 1}
+    rewardCosmeticId: trail_rainbow
+    stickers:
+    - stickerId: letters.paws
+      source: 3
+      icon: {fileID: 3802091392676919337, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 0.8, b: 0.3, a: 1}
+    - stickerId: gift.0
+      source: 4
+      icon: {fileID: 193353044001803548, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 0.75, b: 0.8, a: 1}
+    - stickerId: gift.1
+      source: 4
+      icon: {fileID: 1863680116342960393, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 0.75, b: 0.8, a: 1}
+    - stickerId: gift.2
+      source: 4
+      icon: {fileID: 4242660025116121165, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 0.75, b: 0.8, a: 1}
+    - stickerId: gift.3
+      source: 4
+      icon: {fileID: -8190880372061240236, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+      tint: {r: 1, g: 0.75, b: 0.8, a: 1}

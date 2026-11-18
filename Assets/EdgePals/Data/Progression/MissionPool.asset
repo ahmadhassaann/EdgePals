@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50693e9cd63b8f04ca1c3f52d39b0bed, type: 3}
+  m_Name: MissionPool
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Progression.MissionPool
+  missions:
+  - {fileID: 11400000, guid: 68917a482735a2a40ba68b9596c1a69b, type: 2}
+  - {fileID: 11400000, guid: 4111faa848f10fb499f4afceb7ff644a, type: 2}
+  - {fileID: 11400000, guid: c4ce6c0d5fa3fb14ea40b5c5af442321, type: 2}
+  - {fileID: 11400000, guid: 61d56b5ca2973fc4c82d0cc90095316a, type: 2}
+  - {fileID: 11400000, guid: f10a164388f3d124189fb9a1c97e3501, type: 2}
+  - {fileID: 11400000, guid: 50f0a956b8bac43459fed53badbbfb3d, type: 2}
+  - {fileID: 11400000, guid: afdc74f0aa2906e48b991df0ad3b05f8, type: 2}
+  - {fileID: 11400000, guid: 387e6c3e6423da14186635c9d24514f4, type: 2}
+  - {fileID: 11400000, guid: 0be2ea569c8e72442bda1044a8952a9d, type: 2}
+  - {fileID: 11400000, guid: 3e2bc753b6b519f438287dca17e7eb98, type: 2}
+  - {fileID: 11400000, guid: bb6a18e422f033345928767ee2232405, type: 2}
+  - {fileID: 11400000, guid: 9da41587d5052374abd5e3ef8abc51ad, type: 2}
+  - {fileID: 11400000, guid: defacfa1ef494f8498fb56650124e22b, type: 2}
+  - {fileID: 11400000, guid: 0c659412e12a72c43be1d751b776567e, type: 2}
+  - {fileID: 11400000, guid: 7c07613e70bbfac4dbf271bda7042b19, type: 2}
+  - {fileID: 11400000, guid: 4b7ad614efb409d4f8d366525394bc5b, type: 2}
+  - {fileID: 11400000, guid: a38d46dd306640c4e9bb2e4b33a49f95, type: 2}

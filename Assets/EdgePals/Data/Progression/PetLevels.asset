@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70df4770812779e448cb6cf19825a240, type: 3}
+  m_Name: PetLevels
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Progression.PetLevelTable
+  firstLevelXp: 60
+  extraXpPerLevel: 20
+  rewards:
+  - level: 3
+    cosmeticId: fur_strawberry
+  - level: 5
+    cosmeticId: dance_spin
+  - level: 7
+    cosmeticId: fur_mint
+  - level: 9
+    cosmeticId: dance_swirl
+  - level: 11
+    cosmeticId: fur_lavender
+  - level: 13
+    cosmeticId: dance_hops
+  - level: 15
+    cosmeticId: fur_sunshine
+  - level: 17
+    cosmeticId: dance_wiggle
+  - level: 19
+    cosmeticId: fur_sky
+  - level: 20
+    cosmeticId: dance_jump

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19035cde8ec4a441b7e69583b899a4b, type: 3}
+  m_Name: ProgressionConfig
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.Progression.ProgressionConfig
+  rewards: {fileID: 11400000, guid: 6bc779edb1a2ff246a937b4d679f28df, type: 2}
+  unlocks: {fileID: 11400000, guid: 4ecb24892a7f2994ab7c2770b59600d9, type: 2}
+  missions: {fileID: 11400000, guid: 9a23e8e7cf3cb6845b18760487536557, type: 2}
+  album: {fileID: 11400000, guid: a69bd8dfef2ddfa49824a8dffe5abed6, type: 2}
+  gifts: {fileID: 11400000, guid: 8364ceb227bbd25488c58912fb235ea5, type: 2}
+  petLevels: {fileID: 11400000, guid: 1083cfadece1dea4889a0afb8cc2109d, type: 2}
+  pawLevelStep: 0.1
+  maxPawLevel: 10
+  goldenPawsPerTrack: 2
+  letterHuntCoins: 150
+  letterHuntStickerId: letters.paws
