@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10286945b4a03f44c8e668c636520849, type: 3}
+  m_Name: HudTheme
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.UI.HudTheme
+  font: {fileID: 11400000, guid: a7141fb17a4917244ac68dd87a1e1826, type: 2}
+  outlinedMaterial: {fileID: 2100000, guid: 64b0cd1528daecc409ed6c22b80f703f, type: 2}
+  panel: {fileID: -4147214026715712772, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  circle: {fileID: 4635883900927747720, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  ring: {fileID: -8113943000017674609, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  glow: {fileID: -7294848491456821512, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  coin: {fileID: -4937799242134460900, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  star: {fileID: 3802091392676919337, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  starEmpty: {fileID: 7287774997502263342, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  medals:
+  - {fileID: -6326635742235673836, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  - {fileID: -2359295934168042485, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  - {fileID: 2013885290767430761, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  - {fileID: -858061347907310494, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  heart: {fileID: -3574820651616021983, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  heartEmpty: {fileID: -651005011376069296, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  pause: {fileID: 7429914694830084677, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  play: {fileID: 4904439665288990146, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  restart: {fileID: -877065831318381754, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  gear: {fileID: -1762156721356421273, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  home: {fileID: 6785726884737435188, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  back: {fileID: 1187961194834725857, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  shield: {fileID: -7302615292981491278, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  flag: {fileID: 4372971727497871311, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  finishFlag: {fileID: -3792372093418898616, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  dial: {fileID: -4998690010817512396, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  needle: {fileID: -2885745162627447082, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  music: {fileID: 8810006810511930541, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  sound: {fileID: 6493222095853719535, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  sparkle: {fileID: -6212248581696056474, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  hand: {fileID: -559323719547511051, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  arrow: {fileID: -2043017983467968750, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  confetti:
+  - {fileID: 2934839952434949177, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  - {fileID: -5411023601684004213, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  - {fileID: -8622411352569623436, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  fallbackHead: {fileID: 4885766957804698427, guid: 99c559fbd320a4b499f2b4ef1b6a81ce, type: 3}
+  panelColor: {r: 1, g: 1, b: 1, a: 0.92}
+  textColor: {r: 1, g: 1, b: 1, a: 1}
+  darkText: {r: 0.3, g: 0.2, b: 0.14, a: 1}
+  coinColor: {r: 1, g: 0.8, b: 0.2, a: 1}
+  mint: {r: 0.45, g: 0.86, b: 0.7, a: 1}
+  sky: {r: 0.4, g: 0.72, b: 0.98, a: 1}
+  coral: {r: 1, g: 0.48, b: 0.42, a: 1}
+  lavender: {r: 0.7, g: 0.58, b: 0.95, a: 1}
+  placeColors:
+  - {r: 1, g: 0.8, b: 0.22, a: 1}
+  - {r: 0.8, g: 0.84, b: 0.9, a: 1}
+  - {r: 0.86, g: 0.56, b: 0.32, a: 1}
+  - {r: 0.45, g: 0.86, b: 0.7, a: 1}
