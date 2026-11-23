@@ -1,0 +1,618 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ea92ce2337574f46a9563438bcefabf, type: 3}
+  m_Name: Strings_ur
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.UI.LocalizationTable
+  languageCode: ur
+  languageName: Urdu
+  rightToLeft: 1
+  entries:
+  - key: hud.go
+    text: 'TODO(ur): GO!'
+  - key: hud.place.st
+    text: 'TODO(ur): st'
+  - key: hud.place.nd
+    text: 'TODO(ur): nd'
+  - key: hud.place.rd
+    text: 'TODO(ur): rd'
+  - key: hud.place.th
+    text: 'TODO(ur): th'
+  - key: hud.score
+    text: 'TODO(ur): Score'
+  - key: hud.coins
+    text: 'TODO(ur): Coins'
+  - key: hud.stars
+    text: 'TODO(ur): Stars'
+  - key: hud.combo
+    text: 'TODO(ur): x{0}'
+  - key: hud.kmh
+    text: 'TODO(ur): km/h'
+  - key: hud.zoomies
+    text: 'TODO(ur): Zoomies!'
+  - key: hud.ready
+    text: 'TODO(ur): Ready!'
+  - key: hud.round
+    text: 'TODO(ur): Round {0}/{1}'
+  - key: hud.metres
+    text: 'TODO(ur): {0} m'
+  - key: hud.popup.perfect
+    text: 'TODO(ur): +{0} Perfect!'
+  - key: hud.popup.nearmiss
+    text: 'TODO(ur): +{0} Close one!'
+  - key: hud.popup.star
+    text: 'TODO(ur): +{0} Star!'
+  - key: hud.popup.powerup
+    text: 'TODO(ur): +{0} Power-up!'
+  - key: hud.callout.passedyou
+    text: 'TODO(ur): {name} passed you!'
+  - key: hud.callout.youpassed
+    text: 'TODO(ur): You passed {name}!'
+  - key: hud.finish
+    text: 'TODO(ur): FINISH!'
+  - key: hud.finish.1
+    text: 'TODO(ur): 1st place!'
+  - key: hud.finish.2
+    text: 'TODO(ur): 2nd place!'
+  - key: hud.finish.3
+    text: 'TODO(ur): 3rd place!'
+  - key: hud.finish.4
+    text: 'TODO(ur): 4th place!'
+  - key: hud.greatrun
+    text: 'TODO(ur): Great run!'
+  - key: hud.paused
+    text: 'TODO(ur): Paused'
+  - key: hud.resume
+    text: 'TODO(ur): Play'
+  - key: hud.restart
+    text: 'TODO(ur): Restart'
+  - key: hud.settings
+    text: 'TODO(ur): Settings'
+  - key: hud.quit
+    text: 'TODO(ur): Home'
+  - key: hud.quit.ask
+    text: 'TODO(ur): Leave the race?'
+  - key: hud.back
+    text: 'TODO(ur): Back'
+  - key: hud.music.on
+    text: 'TODO(ur): Music: On'
+  - key: hud.music.off
+    text: 'TODO(ur): Music: Off'
+  - key: hud.sound.on
+    text: 'TODO(ur): Sounds: On'
+  - key: hud.sound.off
+    text: 'TODO(ur): Sounds: Off'
+  - key: menu.music.loud
+    text: 'TODO(ur): Music: Loud'
+  - key: menu.music.medium
+    text: 'TODO(ur): Music: Medium'
+  - key: menu.music.quiet
+    text: 'TODO(ur): Music: Quiet'
+  - key: menu.music.off
+    text: 'TODO(ur): Music: Off'
+  - key: menu.sound.loud
+    text: 'TODO(ur): Sounds: Loud'
+  - key: menu.sound.medium
+    text: 'TODO(ur): Sounds: Medium'
+  - key: menu.sound.quiet
+    text: 'TODO(ur): Sounds: Quiet'
+  - key: menu.sound.off
+    text: 'TODO(ur): Sounds: Off'
+  - key: hud.graphics.auto
+    text: 'TODO(ur): Graphics: Auto'
+  - key: hud.graphics.low
+    text: 'TODO(ur): Graphics: Low'
+  - key: hud.graphics.medium
+    text: 'TODO(ur): Graphics: Medium'
+  - key: hud.graphics.high
+    text: 'TODO(ur): Graphics: High'
+  - key: menu.title
+    text: 'TODO(ur): EdgePals'
+  - key: menu.loading
+    text: 'TODO(ur): Loading...'
+  - key: menu.play
+    text: 'TODO(ur): Grand Prix'
+  - key: menu.quickrace
+    text: 'TODO(ur): Quick Race'
+  - key: menu.endless
+    text: 'TODO(ur): Endless'
+  - key: menu.friends
+    text: 'TODO(ur): Friends'
+  - key: menu.wardrobe
+    text: 'TODO(ur): Wardrobe'
+  - key: menu.stickers
+    text: 'TODO(ur): Stickers'
+  - key: menu.trophies
+    text: 'TODO(ur): Trophies'
+  - key: menu.settings
+    text: 'TODO(ur): Settings'
+  - key: menu.back
+    text: 'TODO(ur): Back'
+  - key: menu.next
+    text: 'TODO(ur): Next'
+  - key: menu.go
+    text: 'TODO(ur): Go!'
+  - key: menu.ok
+    text: 'TODO(ur): OK'
+  - key: menu.yes
+    text: 'TODO(ur): Yes'
+  - key: menu.no
+    text: 'TODO(ur): No'
+  - key: menu.quit.ask
+    text: 'TODO(ur): Leave the game?'
+  - key: menu.choose.pet
+    text: 'TODO(ur): Choose your pet'
+  - key: menu.choose.cup
+    text: 'TODO(ur): Choose a cup'
+  - key: menu.choose.track
+    text: 'TODO(ur): Choose a track'
+  - key: menu.bots
+    text: 'TODO(ur): Bots'
+  - key: menu.easy
+    text: 'TODO(ur): Easy'
+  - key: menu.normal
+    text: 'TODO(ur): Normal'
+  - key: menu.hard
+    text: 'TODO(ur): Hard'
+  - key: menu.notyet
+    text: 'TODO(ur): Not yet'
+  - key: menu.cup.locked
+    text: 'TODO(ur): Finish {name} first'
+  - key: menu.stat.speed
+    text: 'TODO(ur): Speed'
+  - key: menu.stat.agility
+    text: 'TODO(ur): Agility'
+  - key: menu.stat.jump
+    text: 'TODO(ur): Jump'
+  - key: menu.locked
+    text: 'TODO(ur): Locked'
+  - key: menu.unlock.races
+    text: 'TODO(ur): Finish races: {0}/{1}'
+  - key: menu.unlock.stars
+    text: 'TODO(ur): Collect stars: {0}/{1}'
+  - key: menu.unlock.trophies
+    text: 'TODO(ur): Win a cup trophy: {0}/{1}'
+  - key: menu.unlocked
+    text: 'TODO(ur): New friend: {name}!'
+  - key: menu.soon.friends
+    text: 'TODO(ur): Racing with friends is coming soon!'
+  - key: menu.soon.stickers
+    text: 'TODO(ur): Stickers are coming soon!'
+  - key: menu.soon.trophies
+    text: 'TODO(ur): The trophy room is coming soon!'
+  - key: menu.wear
+    text: 'TODO(ur): Wear'
+  - key: menu.takeoff
+    text: 'TODO(ur): Take off'
+  - key: menu.buy
+    text: 'TODO(ur): {0}'
+  - key: menu.needstars
+    text: 'TODO(ur): Needs {0} stars'
+  - key: menu.needcoins
+    text: 'TODO(ur): {0} more coins'
+  - key: menu.tab.0
+    text: 'TODO(ur): Hats'
+  - key: menu.tab.1
+    text: 'TODO(ur): Glasses'
+  - key: menu.tab.2
+    text: 'TODO(ur): Scarves'
+  - key: menu.tab.3
+    text: 'TODO(ur): Fur'
+  - key: menu.tab.4
+    text: 'TODO(ur): Trails'
+  - key: menu.tab.5
+    text: 'TODO(ur): Dances'
+  - key: menu.new
+    text: 'TODO(ur): NEW'
+  - key: menu.vibration.on
+    text: 'TODO(ur): Buzz: On'
+  - key: menu.vibration.off
+    text: 'TODO(ur): Buzz: Off'
+  - key: menu.lefthanded.on
+    text: 'TODO(ur): Left hand: On'
+  - key: menu.lefthanded.off
+    text: 'TODO(ur): Left hand: Off'
+  - key: menu.reducemotion.on
+    text: 'TODO(ur): Calm: On'
+  - key: menu.reducemotion.off
+    text: 'TODO(ur): Calm: Off'
+  - key: menu.largehud.on
+    text: 'TODO(ur): Big HUD: On'
+  - key: menu.largehud.off
+    text: 'TODO(ur): Big HUD: Off'
+  - key: menu.tapcontrols.on
+    text: 'TODO(ur): Tap buttons: On'
+  - key: menu.tapcontrols.off
+    text: 'TODO(ur): Tap buttons: Off'
+  - key: menu.tutorial
+    text: 'TODO(ur): Puppy School'
+  - key: tutorial.lane
+    text: 'TODO(ur): Swipe left or right!'
+  - key: tutorial.dodge
+    text: 'TODO(ur): Swipe to move away!'
+  - key: tutorial.thisway
+    text: 'TODO(ur): Swipe this way!'
+  - key: tutorial.jump
+    text: 'TODO(ur): Swipe up to jump!'
+  - key: tutorial.slide
+    text: 'TODO(ur): Swipe down to slide!'
+  - key: tutorial.coins
+    text: 'TODO(ur): Grab the Paw Coins!'
+  - key: tutorial.zoomies
+    text: 'TODO(ur): Zoomies! Super speed!'
+  - key: tutorial.signature
+    text: 'TODO(ur): Tap your star move!'
+  - key: tutorial.finish
+    text: 'TODO(ur): Run to the finish!'
+  - key: tutorial.great
+    text: 'TODO(ur): Great!'
+  - key: tutorial.done
+    text: 'TODO(ur): You did it! Well done!'
+  - key: tutorial.skip
+    text: 'TODO(ur): Skip'
+  - key: hint.powerup.zoomies
+    text: 'TODO(ur): Zoomies: super speed!'
+  - key: hint.powerup.bubble_shield
+    text: 'TODO(ur): Bubble: one bump is free!'
+  - key: hint.powerup.paw_magnet
+    text: 'TODO(ur): Magnet: coins fly to you!'
+  - key: hint.powerup.spring_paws
+    text: 'TODO(ur): Spring Paws: big jumps!'
+  - key: hint.powerup.double_coins
+    text: 'TODO(ur): Double coins!'
+  - key: menu.howto
+    text: 'TODO(ur): How to play'
+  - key: menu.howto.0
+    text: 'TODO(ur): Swipe left or right to change lanes'
+  - key: menu.howto.1
+    text: 'TODO(ur): Swipe up to jump'
+  - key: menu.howto.2
+    text: 'TODO(ur): Swipe down to slide'
+  - key: menu.howto.3
+    text: 'TODO(ur): Tap twice for your pet''s special move'
+  - key: menu.credits
+    text: 'TODO(ur): Credits'
+  - key: menu.credits.thanks
+    text: 'TODO(ur): EdgePals is made with free art. Thank you to:'
+  - key: menu.parents
+    text: 'TODO(ur): Parents'
+  - key: menu.parent.title
+    text: 'TODO(ur): For grown-ups'
+  - key: menu.parent.hold
+    text: 'TODO(ur): Grown-ups: press and hold'
+  - key: menu.parent.question
+    text: 'TODO(ur): Type the answer'
+  - key: menu.parent.online.on
+    text: 'TODO(ur): Online play: On'
+  - key: menu.parent.online.off
+    text: 'TODO(ur): Online play: Off'
+  - key: menu.parent.privacy
+    text: 'TODO(ur): EdgePals has no ads, no purchases, no chat and no online play.
+      It does not collect any personal data: progress is saved only on this device,
+      and nothing is sent anywhere. Reset progress here deletes it.'
+  - key: menu.parent.privacy.online
+    text: 'TODO(ur): EdgePals has no ads, no purchases and no chat. Progress is saved
+      only on this device. Online play stays off until you switch it on here. When
+      on, it uses a random player id, made-up nicknames and preset emotes only, and
+      connects through Unity''s servers, which see the device''s internet address.'
+  - key: menu.parent.reset
+    text: 'TODO(ur): Reset progress'
+  - key: menu.parent.reset.ask
+    text: 'TODO(ur): Delete all coins, pets and items?'
+  - key: menu.results
+    text: 'TODO(ur): Results'
+  - key: menu.cupresults
+    text: 'TODO(ur): Cup results'
+  - key: menu.you
+    text: 'TODO(ur): You'
+  - key: menu.nextround
+    text: 'TODO(ur): Next round'
+  - key: menu.again
+    text: 'TODO(ur): Race again'
+  - key: menu.menu
+    text: 'TODO(ur): Menu'
+  - key: menu.distance
+    text: 'TODO(ur): Distance'
+  - key: menu.coins
+    text: 'TODO(ur): Coins'
+  - key: menu.stars
+    text: 'TODO(ur): Stars'
+  - key: menu.style
+    text: 'TODO(ur): Style'
+  - key: menu.combo
+    text: 'TODO(ur): Best combo'
+  - key: menu.score
+    text: 'TODO(ur): Score'
+  - key: trophy.Ribbon
+    text: 'TODO(ur): Ribbon'
+  - key: trophy.Bronze
+    text: 'TODO(ur): Bronze'
+  - key: trophy.Silver
+    text: 'TODO(ur): Silver'
+  - key: trophy.Gold
+    text: 'TODO(ur): Gold'
+  - key: net.title
+    text: 'TODO(ur): Play with friends'
+  - key: net.host
+    text: 'TODO(ur): Make a room'
+  - key: net.join
+    text: 'TODO(ur): Join a room'
+  - key: net.quick
+    text: 'TODO(ur): Quick Race'
+  - key: net.join.go
+    text: 'TODO(ur): Join'
+  - key: net.join.step0
+    text: 'TODO(ur): Pick the first word'
+  - key: net.join.step1
+    text: 'TODO(ur): Pick the animal'
+  - key: net.join.step2
+    text: 'TODO(ur): Pick the first number'
+  - key: net.join.step3
+    text: 'TODO(ur): Pick the second number'
+  - key: net.join.step4
+    text: 'TODO(ur): Tap Join!'
+  - key: net.connecting
+    text: 'TODO(ur): Connecting...'
+  - key: net.mode.online
+    text: 'TODO(ur): Race with friends anywhere'
+  - key: net.mode.local
+    text: 'TODO(ur): Test mode: this computer or the same Wi-Fi'
+  - key: net.safety
+    text: 'TODO(ur): Play safe online: never tell anyone your name, school or where
+      you live. Just pets, waves and hearts!'
+  - key: net.parent.needed
+    text: 'TODO(ur): Ask a grown-up to switch on online play in the parent area'
+  - key: net.error.host
+    text: 'TODO(ur): Could not make a room. Try again soon!'
+  - key: net.error.join
+    text: 'TODO(ur): Could not find that room. Check the code!'
+  - key: net.error.quick
+    text: 'TODO(ur): Could not find a race. Try again soon!'
+  - key: net.code
+    text: 'TODO(ur): Room code'
+  - key: net.bot
+    text: 'TODO(ur): Computer pet'
+  - key: net.empty
+    text: 'TODO(ur): Waiting...'
+  - key: net.ready.on
+    text: 'TODO(ur): Ready!'
+  - key: net.ready.off
+    text: 'TODO(ur): Ready?'
+  - key: net.mode.cup
+    text: 'TODO(ur): Cup'
+  - key: net.mode.single
+    text: 'TODO(ur): One race'
+  - key: net.wait.ready
+    text: 'TODO(ur): Waiting for everyone to be ready'
+  - key: net.wait.host
+    text: 'TODO(ur): Waiting for the host to start'
+  - key: net.quick.wait
+    text: 'TODO(ur): Starting soon - computer pets fill empty places'
+  - key: net.leave.ask
+    text: 'TODO(ur): Leave the room?'
+  - key: net.roomclosed
+    text: 'TODO(ur): The room has closed. Well played!'
+  - key: net.waiting
+    text: 'TODO(ur): Waiting for the host'
+  - key: net.hostleft
+    text: 'TODO(ur): Race ended - well done!'
+  - key: net.backtoroom
+    text: 'TODO(ur): Back to room'
+  - key: prog.today
+    text: 'TODO(ur): Today'
+  - key: prog.gift
+    text: 'TODO(ur): Gift'
+  - key: prog.gift.coins
+    text: 'TODO(ur): Daily gift: {coins} coins!'
+  - key: prog.gift.sticker
+    text: 'TODO(ur): Daily gift: a new sticker and {coins} coins!'
+  - key: prog.gift.tomorrow
+    text: 'TODO(ur): You opened today''s gift. Another one tomorrow!'
+  - key: prog.pawlevel
+    text: 'TODO(ur): Paw Level {level}  (score x{x})'
+  - key: prog.missions.all
+    text: 'TODO(ur): All 3 missions done! Paw Level {level}: score x{x}'
+  - key: prog.letters.done
+    text: 'TODO(ur): You found P-A-W-S! +{coins} coins'
+  - key: prog.cup.unlocked
+    text: 'TODO(ur): New cup open: {name}!'
+  - key: prog.page.complete
+    text: 'TODO(ur): Album page complete: {name}!'
+  - key: prog.page.done
+    text: 'TODO(ur): Page complete!'
+  - key: prog.page.reward
+    text: 'TODO(ur): Fill the page to win this!'
+  - key: prog.reward.item
+    text: 'TODO(ur): You got: {name}'
+  - key: prog.reward.detail
+    text: 'TODO(ur): +{place} place
+
+      +{score} score'
+  - key: prog.levelup
+    text: 'TODO(ur): {name} reached level {level}!'
+  - key: prog.levelup.short
+    text: 'TODO(ur): Level up!'
+  - key: prog.level
+    text: 'TODO(ur): Level {level}  +{xp} XP'
+  - key: prog.newbest
+    text: 'TODO(ur): New best!'
+  - key: prog.trophies
+    text: 'TODO(ur): Trophies'
+  - key: prog.trophy.none
+    text: 'TODO(ur): Not won yet'
+  - key: prog.trophy.locked
+    text: 'TODO(ur): Locked'
+  - key: prog.unlock.level
+    text: 'TODO(ur): Pet level: {0}/{1}'
+  - key: prog.unlock.page
+    text: 'TODO(ur): Album page: {0}/{1}'
+  - key: album.title
+    text: 'TODO(ur): Sticker album'
+  - key: album.page.meadow
+    text: 'TODO(ur): Sunny Meadow'
+  - key: album.page.river
+    text: 'TODO(ur): Splashy River'
+  - key: album.page.snow
+    text: 'TODO(ur): Frosty Peaks'
+  - key: album.page.desert
+    text: 'TODO(ur): Golden Desert'
+  - key: album.page.volcano
+    text: 'TODO(ur): Glow Volcano'
+  - key: album.page.trophies
+    text: 'TODO(ur): Trophies'
+  - key: album.page.treasures
+    text: 'TODO(ur): Treasures'
+  - key: mission.jumps
+    text: 'TODO(ur): Jump {0} times'
+  - key: mission.slides
+    text: 'TODO(ur): Slide {0} times'
+  - key: mission.coins
+    text: 'TODO(ur): Collect {0} coins'
+  - key: mission.powerups
+    text: 'TODO(ur): Use {0} power-ups'
+  - key: mission.top2.once
+    text: 'TODO(ur): Finish 2nd or better'
+  - key: mission.top2
+    text: 'TODO(ur): Finish 2nd or better {0} times'
+  - key: mission.perfect
+    text: 'TODO(ur): {0} perfect jumps or slides'
+  - key: mission.stars
+    text: 'TODO(ur): Collect {0} stars'
+  - key: mission.nearmiss
+    text: 'TODO(ur): {0} close dodges'
+  - key: mission.races
+    text: 'TODO(ur): Finish {0} races'
+  - key: mission.cup.meadow
+    text: 'TODO(ur): Race a cup round in Sunny Meadow'
+  - key: mission.cup.river
+    text: 'TODO(ur): Race a cup round by Splashy River'
+  - key: mission.cup.snow
+    text: 'TODO(ur): Race a cup round on Frosty Peaks'
+  - key: mission.cup.desert
+    text: 'TODO(ur): Race a cup round in Golden Desert'
+  - key: mission.cup.volcano
+    text: 'TODO(ur): Race a cup round at Glow Volcano'
+  - key: sig.happy_bark.desc
+    text: 'TODO(ur): Happy Bark: a bubble shield and bonus coins'
+  - key: sig.cat_dash.desc
+    text: 'TODO(ur): Cat Dash: a super-quick lane hop'
+  - key: sig.super_hop.desc
+    text: 'TODO(ur): Super Hop: a giant jump over crates'
+  - key: sig.mini_zoomies.desc
+    text: 'TODO(ur): Mini Zoomies: a short burst of speed'
+  - key: pet.biscuit.name
+    text: 'TODO(ur): Biscuit'
+  - key: pet.luna.name
+    text: 'TODO(ur): Luna'
+  - key: pet.clover.name
+    text: 'TODO(ur): Clover'
+  - key: pet.pepper.name
+    text: 'TODO(ur): Pepper'
+  - key: cosmetic.hat_party
+    text: 'TODO(ur): Party Hat'
+  - key: cosmetic.hat_beanie
+    text: 'TODO(ur): Cosy Beanie'
+  - key: cosmetic.hat_flowers
+    text: 'TODO(ur): Flower Crown'
+  - key: cosmetic.hat_tophat
+    text: 'TODO(ur): Top Hat'
+  - key: cosmetic.hat_crown
+    text: 'TODO(ur): Golden Crown'
+  - key: cosmetic.glasses_round
+    text: 'TODO(ur): Round Specs'
+  - key: cosmetic.glasses_star
+    text: 'TODO(ur): Star Shades'
+  - key: cosmetic.glasses_heart
+    text: 'TODO(ur): Heart Shades'
+  - key: cosmetic.glasses_cool
+    text: 'TODO(ur): Cool Shades'
+  - key: cosmetic.neck_scarf
+    text: 'TODO(ur): Snug Scarf'
+  - key: cosmetic.neck_bowtie
+    text: 'TODO(ur): Bow Tie'
+  - key: cosmetic.neck_bandana
+    text: 'TODO(ur): Bandana'
+  - key: cosmetic.neck_bell
+    text: 'TODO(ur): Bell Collar'
+  - key: cosmetic.fur_strawberry
+    text: 'TODO(ur): Strawberry'
+  - key: cosmetic.fur_mint
+    text: 'TODO(ur): Mint'
+  - key: cosmetic.fur_lavender
+    text: 'TODO(ur): Lavender'
+  - key: cosmetic.fur_sunshine
+    text: 'TODO(ur): Sunshine'
+  - key: cosmetic.fur_sky
+    text: 'TODO(ur): Sky Blue'
+  - key: cosmetic.trail_gold
+    text: 'TODO(ur): Gold Sparkle'
+  - key: cosmetic.trail_bubblegum
+    text: 'TODO(ur): Bubblegum'
+  - key: cosmetic.trail_ocean
+    text: 'TODO(ur): Ocean'
+  - key: cosmetic.trail_rainbow
+    text: 'TODO(ur): Rainbow'
+  - key: cosmetic.dance_spin
+    text: 'TODO(ur): Spin'
+  - key: cosmetic.dance_swirl
+    text: 'TODO(ur): Tail Swirl'
+  - key: cosmetic.dance_hops
+    text: 'TODO(ur): Bunny Hops'
+  - key: cosmetic.dance_wiggle
+    text: 'TODO(ur): Wiggle'
+  - key: cosmetic.dance_jump
+    text: 'TODO(ur): Happy Jump'
+  - key: cosmetic.dance_shimmy
+    text: 'TODO(ur): Shimmy'
+  - key: cup.sunny_cup.name
+    text: 'TODO(ur): Sunny Cup'
+  - key: cup.splash_cup.name
+    text: 'TODO(ur): Splash Cup'
+  - key: cup.frost_cup.name
+    text: 'TODO(ur): Frost Cup'
+  - key: cup.sand_cup.name
+    text: 'TODO(ur): Sand Cup'
+  - key: cup.fire_ice_cup.name
+    text: 'TODO(ur): Fire and Ice Cup'
+  - key: track.track01_sunny_meadow
+    text: 'TODO(ur): Sunny Meadow'
+  - key: track.track02_sunny_splash
+    text: 'TODO(ur): Sunny Splash'
+  - key: track.meadow_01
+    text: 'TODO(ur): Meadow Dash'
+  - key: track.river_01
+    text: 'TODO(ur): Riverside Run'
+  - key: track.snow_01
+    text: 'TODO(ur): Frosty Trail'
+  - key: track.desert_01
+    text: 'TODO(ur): Pyramid Path'
+  - key: track.volcano_01
+    text: 'TODO(ur): Glow Valley'
+  - key: track.meadow_river_01
+    text: 'TODO(ur): Splash Ahead'
+  - key: track.river_meadow_01
+    text: 'TODO(ur): Home by the Meadow'
+  - key: track.river_snow_01
+    text: 'TODO(ur): Into the Frost'
+  - key: track.snow_meadow_01
+    text: 'TODO(ur): Spring Thaw'
+  - key: track.snow_desert_01
+    text: 'TODO(ur): Snow to Sand'
+  - key: track.desert_snow_01
+    text: 'TODO(ur): Sand to Snow'
+  - key: track.desert_volcano_01
+    text: 'TODO(ur): Sunset Glow'
+  - key: track.volcano_desert_01
+    text: 'TODO(ur): Warm Winds'
+  - key: track.volcano_snow_01
+    text: 'TODO(ur): Fire and Ice'
+  - key: track.grand_tour_01
+    text: 'TODO(ur): Grand Tour'

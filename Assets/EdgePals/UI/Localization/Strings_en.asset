@@ -1,0 +1,618 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ea92ce2337574f46a9563438bcefabf, type: 3}
+  m_Name: Strings_en
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.UI.LocalizationTable
+  languageCode: en
+  languageName: English
+  rightToLeft: 0
+  entries:
+  - key: hud.go
+    text: GO!
+  - key: hud.place.st
+    text: st
+  - key: hud.place.nd
+    text: nd
+  - key: hud.place.rd
+    text: rd
+  - key: hud.place.th
+    text: th
+  - key: hud.score
+    text: Score
+  - key: hud.coins
+    text: Coins
+  - key: hud.stars
+    text: Stars
+  - key: hud.combo
+    text: x{0}
+  - key: hud.kmh
+    text: km/h
+  - key: hud.zoomies
+    text: Zoomies!
+  - key: hud.ready
+    text: Ready!
+  - key: hud.round
+    text: Round {0}/{1}
+  - key: hud.metres
+    text: '{0} m'
+  - key: hud.popup.perfect
+    text: +{0} Perfect!
+  - key: hud.popup.nearmiss
+    text: +{0} Close one!
+  - key: hud.popup.star
+    text: +{0} Star!
+  - key: hud.popup.powerup
+    text: +{0} Power-up!
+  - key: hud.callout.passedyou
+    text: '{name} passed you!'
+  - key: hud.callout.youpassed
+    text: You passed {name}!
+  - key: hud.finish
+    text: FINISH!
+  - key: hud.finish.1
+    text: 1st place!
+  - key: hud.finish.2
+    text: 2nd place!
+  - key: hud.finish.3
+    text: 3rd place!
+  - key: hud.finish.4
+    text: 4th place!
+  - key: hud.greatrun
+    text: Great run!
+  - key: hud.paused
+    text: Paused
+  - key: hud.resume
+    text: Play
+  - key: hud.restart
+    text: Restart
+  - key: hud.settings
+    text: Settings
+  - key: hud.quit
+    text: Home
+  - key: hud.quit.ask
+    text: Leave the race?
+  - key: hud.back
+    text: Back
+  - key: hud.music.on
+    text: 'Music: On'
+  - key: hud.music.off
+    text: 'Music: Off'
+  - key: hud.sound.on
+    text: 'Sounds: On'
+  - key: hud.sound.off
+    text: 'Sounds: Off'
+  - key: menu.music.loud
+    text: 'Music: Loud'
+  - key: menu.music.medium
+    text: 'Music: Medium'
+  - key: menu.music.quiet
+    text: 'Music: Quiet'
+  - key: menu.music.off
+    text: 'Music: Off'
+  - key: menu.sound.loud
+    text: 'Sounds: Loud'
+  - key: menu.sound.medium
+    text: 'Sounds: Medium'
+  - key: menu.sound.quiet
+    text: 'Sounds: Quiet'
+  - key: menu.sound.off
+    text: 'Sounds: Off'
+  - key: hud.graphics.auto
+    text: 'Graphics: Auto'
+  - key: hud.graphics.low
+    text: 'Graphics: Low'
+  - key: hud.graphics.medium
+    text: 'Graphics: Medium'
+  - key: hud.graphics.high
+    text: 'Graphics: High'
+  - key: menu.title
+    text: EdgePals
+  - key: menu.loading
+    text: Loading...
+  - key: menu.play
+    text: Grand Prix
+  - key: menu.quickrace
+    text: Quick Race
+  - key: menu.endless
+    text: Endless
+  - key: menu.friends
+    text: Friends
+  - key: menu.wardrobe
+    text: Wardrobe
+  - key: menu.stickers
+    text: Stickers
+  - key: menu.trophies
+    text: Trophies
+  - key: menu.settings
+    text: Settings
+  - key: menu.back
+    text: Back
+  - key: menu.next
+    text: Next
+  - key: menu.go
+    text: Go!
+  - key: menu.ok
+    text: OK
+  - key: menu.yes
+    text: Yes
+  - key: menu.no
+    text: No
+  - key: menu.quit.ask
+    text: Leave the game?
+  - key: menu.choose.pet
+    text: Choose your pet
+  - key: menu.choose.cup
+    text: Choose a cup
+  - key: menu.choose.track
+    text: Choose a track
+  - key: menu.bots
+    text: Bots
+  - key: menu.easy
+    text: Easy
+  - key: menu.normal
+    text: Normal
+  - key: menu.hard
+    text: Hard
+  - key: menu.notyet
+    text: Not yet
+  - key: menu.cup.locked
+    text: Finish {name} first
+  - key: menu.stat.speed
+    text: Speed
+  - key: menu.stat.agility
+    text: Agility
+  - key: menu.stat.jump
+    text: Jump
+  - key: menu.locked
+    text: Locked
+  - key: menu.unlock.races
+    text: 'Finish races: {0}/{1}'
+  - key: menu.unlock.stars
+    text: 'Collect stars: {0}/{1}'
+  - key: menu.unlock.trophies
+    text: 'Win a cup trophy: {0}/{1}'
+  - key: menu.unlocked
+    text: 'New friend: {name}!'
+  - key: menu.soon.friends
+    text: Racing with friends is coming soon!
+  - key: menu.soon.stickers
+    text: Stickers are coming soon!
+  - key: menu.soon.trophies
+    text: The trophy room is coming soon!
+  - key: menu.wear
+    text: Wear
+  - key: menu.takeoff
+    text: Take off
+  - key: menu.buy
+    text: '{0}'
+  - key: menu.needstars
+    text: Needs {0} stars
+  - key: menu.needcoins
+    text: '{0} more coins'
+  - key: menu.tab.0
+    text: Hats
+  - key: menu.tab.1
+    text: Glasses
+  - key: menu.tab.2
+    text: Scarves
+  - key: menu.tab.3
+    text: Fur
+  - key: menu.tab.4
+    text: Trails
+  - key: menu.tab.5
+    text: Dances
+  - key: menu.new
+    text: NEW
+  - key: menu.vibration.on
+    text: 'Buzz: On'
+  - key: menu.vibration.off
+    text: 'Buzz: Off'
+  - key: menu.lefthanded.on
+    text: 'Left hand: On'
+  - key: menu.lefthanded.off
+    text: 'Left hand: Off'
+  - key: menu.reducemotion.on
+    text: 'Calm: On'
+  - key: menu.reducemotion.off
+    text: 'Calm: Off'
+  - key: menu.largehud.on
+    text: 'Big HUD: On'
+  - key: menu.largehud.off
+    text: 'Big HUD: Off'
+  - key: menu.tapcontrols.on
+    text: 'Tap buttons: On'
+  - key: menu.tapcontrols.off
+    text: 'Tap buttons: Off'
+  - key: menu.tutorial
+    text: Puppy School
+  - key: tutorial.lane
+    text: Swipe left or right!
+  - key: tutorial.dodge
+    text: Swipe to move away!
+  - key: tutorial.thisway
+    text: Swipe this way!
+  - key: tutorial.jump
+    text: Swipe up to jump!
+  - key: tutorial.slide
+    text: Swipe down to slide!
+  - key: tutorial.coins
+    text: Grab the Paw Coins!
+  - key: tutorial.zoomies
+    text: Zoomies! Super speed!
+  - key: tutorial.signature
+    text: Tap your star move!
+  - key: tutorial.finish
+    text: Run to the finish!
+  - key: tutorial.great
+    text: Great!
+  - key: tutorial.done
+    text: You did it! Well done!
+  - key: tutorial.skip
+    text: Skip
+  - key: hint.powerup.zoomies
+    text: 'Zoomies: super speed!'
+  - key: hint.powerup.bubble_shield
+    text: 'Bubble: one bump is free!'
+  - key: hint.powerup.paw_magnet
+    text: 'Magnet: coins fly to you!'
+  - key: hint.powerup.spring_paws
+    text: 'Spring Paws: big jumps!'
+  - key: hint.powerup.double_coins
+    text: Double coins!
+  - key: menu.howto
+    text: How to play
+  - key: menu.howto.0
+    text: Swipe left or right to change lanes
+  - key: menu.howto.1
+    text: Swipe up to jump
+  - key: menu.howto.2
+    text: Swipe down to slide
+  - key: menu.howto.3
+    text: Tap twice for your pet's special move
+  - key: menu.credits
+    text: Credits
+  - key: menu.credits.thanks
+    text: 'EdgePals is made with free art. Thank you to:'
+  - key: menu.parents
+    text: Parents
+  - key: menu.parent.title
+    text: For grown-ups
+  - key: menu.parent.hold
+    text: 'Grown-ups: press and hold'
+  - key: menu.parent.question
+    text: Type the answer
+  - key: menu.parent.online.on
+    text: 'Online play: On'
+  - key: menu.parent.online.off
+    text: 'Online play: Off'
+  - key: menu.parent.privacy
+    text: 'EdgePals has no ads, no purchases, no chat and no online play. It does
+      not collect any personal data: progress is saved only on this device, and nothing
+      is sent anywhere. Reset progress here deletes it.'
+  - key: menu.parent.privacy.online
+    text: EdgePals has no ads, no purchases and no chat. Progress is saved only on
+      this device. Online play stays off until you switch it on here. When on, it
+      uses a random player id, made-up nicknames and preset emotes only, and connects
+      through Unity's servers, which see the device's internet address.
+  - key: menu.parent.reset
+    text: Reset progress
+  - key: menu.parent.reset.ask
+    text: Delete all coins, pets and items?
+  - key: menu.results
+    text: Results
+  - key: menu.cupresults
+    text: Cup results
+  - key: menu.you
+    text: You
+  - key: menu.nextround
+    text: Next round
+  - key: menu.again
+    text: Race again
+  - key: menu.menu
+    text: Menu
+  - key: menu.distance
+    text: Distance
+  - key: menu.coins
+    text: Coins
+  - key: menu.stars
+    text: Stars
+  - key: menu.style
+    text: Style
+  - key: menu.combo
+    text: Best combo
+  - key: menu.score
+    text: Score
+  - key: trophy.Ribbon
+    text: Ribbon
+  - key: trophy.Bronze
+    text: Bronze
+  - key: trophy.Silver
+    text: Silver
+  - key: trophy.Gold
+    text: Gold
+  - key: net.title
+    text: Play with friends
+  - key: net.host
+    text: Make a room
+  - key: net.join
+    text: Join a room
+  - key: net.quick
+    text: Quick Race
+  - key: net.join.go
+    text: Join
+  - key: net.join.step0
+    text: Pick the first word
+  - key: net.join.step1
+    text: Pick the animal
+  - key: net.join.step2
+    text: Pick the first number
+  - key: net.join.step3
+    text: Pick the second number
+  - key: net.join.step4
+    text: Tap Join!
+  - key: net.connecting
+    text: Connecting...
+  - key: net.mode.online
+    text: Race with friends anywhere
+  - key: net.mode.local
+    text: 'Test mode: this computer or the same Wi-Fi'
+  - key: net.safety
+    text: 'Play safe online: never tell anyone your name, school or where you live.
+      Just pets, waves and hearts!'
+  - key: net.parent.needed
+    text: Ask a grown-up to switch on online play in the parent area
+  - key: net.error.host
+    text: Could not make a room. Try again soon!
+  - key: net.error.join
+    text: Could not find that room. Check the code!
+  - key: net.error.quick
+    text: Could not find a race. Try again soon!
+  - key: net.code
+    text: Room code
+  - key: net.bot
+    text: Computer pet
+  - key: net.empty
+    text: Waiting...
+  - key: net.ready.on
+    text: Ready!
+  - key: net.ready.off
+    text: Ready?
+  - key: net.mode.cup
+    text: Cup
+  - key: net.mode.single
+    text: One race
+  - key: net.wait.ready
+    text: Waiting for everyone to be ready
+  - key: net.wait.host
+    text: Waiting for the host to start
+  - key: net.quick.wait
+    text: Starting soon - computer pets fill empty places
+  - key: net.leave.ask
+    text: Leave the room?
+  - key: net.roomclosed
+    text: The room has closed. Well played!
+  - key: net.waiting
+    text: Waiting for the host
+  - key: net.hostleft
+    text: Race ended - well done!
+  - key: net.backtoroom
+    text: Back to room
+  - key: prog.today
+    text: Today
+  - key: prog.gift
+    text: Gift
+  - key: prog.gift.coins
+    text: 'Daily gift: {coins} coins!'
+  - key: prog.gift.sticker
+    text: 'Daily gift: a new sticker and {coins} coins!'
+  - key: prog.gift.tomorrow
+    text: You opened today's gift. Another one tomorrow!
+  - key: prog.pawlevel
+    text: Paw Level {level}  (score x{x})
+  - key: prog.missions.all
+    text: 'All 3 missions done! Paw Level {level}: score x{x}'
+  - key: prog.letters.done
+    text: You found P-A-W-S! +{coins} coins
+  - key: prog.cup.unlocked
+    text: 'New cup open: {name}!'
+  - key: prog.page.complete
+    text: 'Album page complete: {name}!'
+  - key: prog.page.done
+    text: Page complete!
+  - key: prog.page.reward
+    text: Fill the page to win this!
+  - key: prog.reward.item
+    text: 'You got: {name}'
+  - key: prog.reward.detail
+    text: '+{place} place
+
+      +{score} score'
+  - key: prog.levelup
+    text: '{name} reached level {level}!'
+  - key: prog.levelup.short
+    text: Level up!
+  - key: prog.level
+    text: Level {level}  +{xp} XP
+  - key: prog.newbest
+    text: New best!
+  - key: prog.trophies
+    text: Trophies
+  - key: prog.trophy.none
+    text: Not won yet
+  - key: prog.trophy.locked
+    text: Locked
+  - key: prog.unlock.level
+    text: 'Pet level: {0}/{1}'
+  - key: prog.unlock.page
+    text: 'Album page: {0}/{1}'
+  - key: album.title
+    text: Sticker album
+  - key: album.page.meadow
+    text: Sunny Meadow
+  - key: album.page.river
+    text: Splashy River
+  - key: album.page.snow
+    text: Frosty Peaks
+  - key: album.page.desert
+    text: Golden Desert
+  - key: album.page.volcano
+    text: Glow Volcano
+  - key: album.page.trophies
+    text: Trophies
+  - key: album.page.treasures
+    text: Treasures
+  - key: mission.jumps
+    text: Jump {0} times
+  - key: mission.slides
+    text: Slide {0} times
+  - key: mission.coins
+    text: Collect {0} coins
+  - key: mission.powerups
+    text: Use {0} power-ups
+  - key: mission.top2.once
+    text: Finish 2nd or better
+  - key: mission.top2
+    text: Finish 2nd or better {0} times
+  - key: mission.perfect
+    text: '{0} perfect jumps or slides'
+  - key: mission.stars
+    text: Collect {0} stars
+  - key: mission.nearmiss
+    text: '{0} close dodges'
+  - key: mission.races
+    text: Finish {0} races
+  - key: mission.cup.meadow
+    text: Race a cup round in Sunny Meadow
+  - key: mission.cup.river
+    text: Race a cup round by Splashy River
+  - key: mission.cup.snow
+    text: Race a cup round on Frosty Peaks
+  - key: mission.cup.desert
+    text: Race a cup round in Golden Desert
+  - key: mission.cup.volcano
+    text: Race a cup round at Glow Volcano
+  - key: sig.happy_bark.desc
+    text: 'Happy Bark: a bubble shield and bonus coins'
+  - key: sig.cat_dash.desc
+    text: 'Cat Dash: a super-quick lane hop'
+  - key: sig.super_hop.desc
+    text: 'Super Hop: a giant jump over crates'
+  - key: sig.mini_zoomies.desc
+    text: 'Mini Zoomies: a short burst of speed'
+  - key: pet.biscuit.name
+    text: Biscuit
+  - key: pet.luna.name
+    text: Luna
+  - key: pet.clover.name
+    text: Clover
+  - key: pet.pepper.name
+    text: Pepper
+  - key: cosmetic.hat_party
+    text: Party Hat
+  - key: cosmetic.hat_beanie
+    text: Cosy Beanie
+  - key: cosmetic.hat_flowers
+    text: Flower Crown
+  - key: cosmetic.hat_tophat
+    text: Top Hat
+  - key: cosmetic.hat_crown
+    text: Golden Crown
+  - key: cosmetic.glasses_round
+    text: Round Specs
+  - key: cosmetic.glasses_star
+    text: Star Shades
+  - key: cosmetic.glasses_heart
+    text: Heart Shades
+  - key: cosmetic.glasses_cool
+    text: Cool Shades
+  - key: cosmetic.neck_scarf
+    text: Snug Scarf
+  - key: cosmetic.neck_bowtie
+    text: Bow Tie
+  - key: cosmetic.neck_bandana
+    text: Bandana
+  - key: cosmetic.neck_bell
+    text: Bell Collar
+  - key: cosmetic.fur_strawberry
+    text: Strawberry
+  - key: cosmetic.fur_mint
+    text: Mint
+  - key: cosmetic.fur_lavender
+    text: Lavender
+  - key: cosmetic.fur_sunshine
+    text: Sunshine
+  - key: cosmetic.fur_sky
+    text: Sky Blue
+  - key: cosmetic.trail_gold
+    text: Gold Sparkle
+  - key: cosmetic.trail_bubblegum
+    text: Bubblegum
+  - key: cosmetic.trail_ocean
+    text: Ocean
+  - key: cosmetic.trail_rainbow
+    text: Rainbow
+  - key: cosmetic.dance_spin
+    text: Spin
+  - key: cosmetic.dance_swirl
+    text: Tail Swirl
+  - key: cosmetic.dance_hops
+    text: Bunny Hops
+  - key: cosmetic.dance_wiggle
+    text: Wiggle
+  - key: cosmetic.dance_jump
+    text: Happy Jump
+  - key: cosmetic.dance_shimmy
+    text: Shimmy
+  - key: cup.sunny_cup.name
+    text: Sunny Cup
+  - key: cup.splash_cup.name
+    text: Splash Cup
+  - key: cup.frost_cup.name
+    text: Frost Cup
+  - key: cup.sand_cup.name
+    text: Sand Cup
+  - key: cup.fire_ice_cup.name
+    text: Fire and Ice Cup
+  - key: track.track01_sunny_meadow
+    text: Sunny Meadow
+  - key: track.track02_sunny_splash
+    text: Sunny Splash
+  - key: track.meadow_01
+    text: Meadow Dash
+  - key: track.river_01
+    text: Riverside Run
+  - key: track.snow_01
+    text: Frosty Trail
+  - key: track.desert_01
+    text: Pyramid Path
+  - key: track.volcano_01
+    text: Glow Valley
+  - key: track.meadow_river_01
+    text: Splash Ahead
+  - key: track.river_meadow_01
+    text: Home by the Meadow
+  - key: track.river_snow_01
+    text: Into the Frost
+  - key: track.snow_meadow_01
+    text: Spring Thaw
+  - key: track.snow_desert_01
+    text: Snow to Sand
+  - key: track.desert_snow_01
+    text: Sand to Snow
+  - key: track.desert_volcano_01
+    text: Sunset Glow
+  - key: track.volcano_desert_01
+    text: Warm Winds
+  - key: track.volcano_snow_01
+    text: Fire and Ice
+  - key: track.grand_tour_01
+    text: Grand Tour
