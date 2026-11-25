@@ -1,0 +1,14 @@
+<!--
+  P16: what Medium managed stripping must keep.
+  - EdgePals.Runtime: save data, settings and recordings go through JsonUtility, and inspector-wired
+    UnityEvents/serialized types must survive; the game assembly is small, so it is kept whole.
+  - Netcode and Unity Gaming Services (online play, P11) create some types by reflection.
+-->
+<linker>
+  <assembly fullname="EdgePals.Runtime" preserve="all" />
+  <assembly fullname="Unity.Netcode.Runtime" preserve="all" />
+  <assembly fullname="Unity.Networking.Transport" preserve="all" />
+  <assembly fullname="Unity.Services.Core" preserve="all" />
+  <assembly fullname="Unity.Services.Authentication" preserve="all" />
+  <assembly fullname="Unity.Services.Multiplayer" preserve="all" />
+</linker>
