@@ -1,0 +1,24 @@
+- Nature Kit (2.1) by Kenney (www.kenney.nl) (CC0 1.0)
+- Platformer Kit (4.1) by Kenney (www.kenney.nl) (CC0 1.0)
+- KayKit Forest Nature Pack (1.0, free tier) by Kay Lousberg (www.kaylousberg.com) (CC0 1.0)
+- Fredoka (variable, wdth/wght) by The Fredoka Project Authors (hafontia) (SIL Open Font License 1.1)
+- Interface Sounds (1.0) by Kenney (www.kenney.nl) (CC0 1.0)
+- Impact Sounds (1.0) by Kenney (www.kenney.nl) (CC0 1.0)
+- Digital Audio (1.0) by Kenney (www.kenney.nl) (CC0 1.0)
+- Music Jingles (1.0) by Kenney (www.kenney.nl) (CC0 1.0)
+- Happy Clappy Loop by OwlishMedia (CC0 1.0)
+- Joyfully (loop version) by MintoDog (CC0 1.0)
+- Sunrise Over Water by SterlingRay (CC0 1.0)
+- Happy synths loop with slight christmas feeling by 3xBlast (CC0 1.0)
+- Desert Loop by iamoneabe (CC0 1.0)
+- Tropical Loop by wipics (CC0 1.0)
+- Jump by ThePixel (CC0 1.0)
+- Pet voices: Dog barking mono (Brandon Morris, submitted by HaelDB; CC0, also OGA-BY 3.0), Cat Purr & Meow (Kerzoven), Meowing Cat Made in LabChirp (Traceletz), Squeak toy sounds (bart) (CC0 1.0)
+
+Fonts
+- Fredoka: Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One).
+- Liberation Sans: Digitized data copyright (c) 2010 Google Corporation with Reserved Font Arimo, Tinos and Cousine. Copyright (c) 2012 Red Hat, Inc. with Reserved Font Name Liberation.
+Both fonts are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+Made with Unity. Pets, worlds, icons and game design: made for EdgePals.
+Thank you to every artist who shares their work for free.

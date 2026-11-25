@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 636a1eddd1353cd42aa8f9c8bbf9f1f6, type: 3}
+  m_Name: MenuTheme
+  m_EditorClassIdentifier: EdgePals.Runtime::EdgePals.UI.MenuTheme
+  hud: {fileID: 11400000, guid: 3ad7e5e8ee2460f4fbbefc1ee2520add, type: 2}
+  trophy: {fileID: -3912191168958898145, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  infinity: {fileID: 2846455671358680284, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  friends: {fileID: -2038230596587323310, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  hanger: {fileID: 7434271934933868450, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  sticker: {fileID: 8110917691811237649, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  lockIcon: {fileID: 8464627282614862601, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  check: {fileID: 2275446582114272962, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  cross: {fileID: -8251442080415751714, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  question: {fileID: -8655182165798803287, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  info: {fileID: 3164007730830291572, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  parent: {fileID: -3528901986917164004, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  vibration: {fileID: 5724345386508495341, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  globe: {fileID: -4195352488869587978, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  hand: {fileID: -559323719547511051, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  gift: {fileID: 8275821790882011261, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  goldenPaw: {fileID: -3673244822926530992, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  difficulty:
+  - {fileID: -466313285030213939, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -8679396308505410338, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -5386307025896964632, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  stats:
+  - {fileID: 2582130721933184153, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: 21974341031076319, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -3154622130117118783, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  gestures:
+  - {fileID: 8846993585702117382, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: 438651751143700200, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -790375084321770822, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -948794265020003486, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  wardrobeTabs:
+  - {fileID: -7285094799096962041, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -6072055209333291618, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -1396344169362570347, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -844088290667615400, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -7227955346928429598, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
+  - {fileID: -4018069392877734004, guid: 5481ad248a6bbe140a9bbaf5cc81d755, type: 3}
