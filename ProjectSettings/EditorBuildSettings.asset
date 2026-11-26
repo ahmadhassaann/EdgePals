@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/EdgePals/Scenes/Bootstrap.unity
+    guid: 1099da563376ce546886cba736749183
+  - enabled: 1
+    path: Assets/EdgePals/Scenes/MainMenu.unity
+    guid: 9d6f772bb9ebe654fbec11de1783aa8a
+  - enabled: 1
+    path: Assets/EdgePals/Scenes/PetSelection.unity
+    guid: 50d73e0293fdac44d9d104eead19ee52
+  - enabled: 1
+    path: Assets/EdgePals/Scenes/Race01.unity
+    guid: 38d85d3f0329e5a4bb11c57629719b0b
+  - enabled: 1
+    path: Assets/EdgePals/Scenes/Results.unity
+    guid: d0d6aa941f7faaf4b942e3a106a6b214
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
